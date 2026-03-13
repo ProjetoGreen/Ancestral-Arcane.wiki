@@ -10,8 +10,8 @@ The core block to inscribe magic and upgrade runes.
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> | | | **Arcane Smithing Table** |
-| **[Planks]** | **[Planks]** | | | |
-| **[Planks]** | **[Planks]** | | | |
+| <img src="imgs/oak_planks.png" width="32"> | <img src="imgs/oak_planks.png" width="32"> | | | |
+| <img src="imgs/oak_planks.png" width="32"> | <img src="imgs/oak_planks.png" width="32"> | | | |
 
 ### Home Anchor
 A mystical anchor for specific teleportation or home bindings.

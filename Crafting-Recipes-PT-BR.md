@@ -10,8 +10,8 @@ O bloco essencial para inscrever e aprimorar Runas e Grimórios.
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> | | | **Mesa Arcana** |
-| **[Tábua]** | **[Tábua]** | | | |
-| **[Tábua]** | **[Tábua]** | | | |
+| <img src="imgs/oak_planks.png" width="32"> | <img src="imgs/oak_planks.png" width="32"> | | | |
+| <img src="imgs/oak_planks.png" width="32"> | <img src="imgs/oak_planks.png" width="32"> | | | |
 
 ### Âncora do Lar (Home Anchor)
 
