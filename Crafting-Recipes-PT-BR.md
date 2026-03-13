@@ -34,48 +34,169 @@ As Runas Brutas devem ser cozidas (assadas) numa **Alta Fornalha (Blast Furnace)
 | <img src="imgs/glow_stone.png" width="32"> | | <img src="imgs/glow_stone.png" width="32"> | | **Runa Bruta (Tier 1)** |
 | <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> | | |
 
-### Runa Bruta Tiers 5
-*Exemplo prático simulando o upgrade de Tiers usando o Catalisador envolta da Runa anterior.*
+<details>
+<summary><b>Clique para expandir todos os Upgrades de Runa Bruta (Tier 2-5)</b></summary>
+<br>
 
+### Runa Bruta (Tier 2)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/quartz.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/quartz.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T1)* | <img src="imgs/quartz.png" width="32"> | | **Runa Bruta (Tier 2)** |
+| | <img src="imgs/quartz.png" width="32"> | | | |
+
+### Runa Bruta (Tier 3)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/amethyst_shard.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T2)* | <img src="imgs/amethyst_shard.png" width="32"> | | **Runa Bruta (Tier 3)** |
+| | <img src="imgs/amethyst_shard.png" width="32"> | | | |
+
+### Runa Bruta (Tier 4)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/emerald.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/emerald.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T3)* | <img src="imgs/emerald.png" width="32"> | | **Runa Bruta (Tier 4)** |
+| | <img src="imgs/emerald.png" width="32"> | | | |
+
+### Runa Bruta (Tier 5)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | | <img src="imgs/nether_star.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
 | <img src="imgs/nether_star.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T4)* | <img src="imgs/nether_star.png" width="32"> | | **Runa Bruta (Tier 5)** |
 | | <img src="imgs/nether_star.png" width="32"> | | | |
 
-* **Catalisador Tier 2:** Quartzo Nether
-* **Catalisador Tier 3:** Fragmento de Ametista
-* **Catalisador Tier 4:** Esmeralda
-* **Catalisador Tier 5:** Estrela do Nether
+</details>
 
 ---
 
 ## 📜 Pergaminhos de Feitiço (Scrolls)
 Os pergaminhos contém o vetor puro do feitiço sendo escritos na folha através de Corantes base.
 
+<details>
+<summary><b>Clique para expandir as receitas de todos os 17 Pergaminhos</b></summary>
+<br>
+
+### Fire Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_fire.png" width="32"> |
-| | **[Corante]** | | | **Pergaminho de Feitiço** |
+| | <img src="imgs/red_dye.png" width="32"> | | | **Fire Scroll** |
 | | | | | |
 
-* **Fire Scroll:** Corante Vermelho
-* **Fire Friend Scroll:** Corante Laranja
-* **Storm Scroll:** Corante Azul
-* **Frost Scroll:** Corante Azul Claro
-* **Frost Walker Scroll:** Corante Ciano
-* **Heal Scroll:** Corante Rosa
-* **Breaker Scroll:** Corante Cinza
-* **Breathe Scroll:** Corante Branco
-* **Cleanse Scroll:** Corante Verde Limão (Lime)
-* **Fertilize Scroll:** Corante Verde
-* **Light Scroll:** Corante Amarelo
-* **Mend Scroll:** Corante Magenta
-* **Reach Scroll:** Corante Lilás (Purple)
-* **Silence Scroll:** Corante Preto
-* **Stabilize Scroll:** Corante Marrom
-* **Stonebind Scroll:** Corante Cinza Claro
-* **Ward Scroll:** Corante Ciano
+### Fire Friend Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_fire_friend.png" width="32"> |
+| | <img src="imgs/orange_dye.png" width="32"> | | | **Fire Friend Scroll** |
+| | | | | |
+
+### Storm Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_storm.png" width="32"> |
+| | <img src="imgs/blue_dye.png" width="32"> | | | **Storm Scroll** |
+| | | | | |
+
+### Frost Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_frost.png" width="32"> |
+| | <img src="imgs/light_blue_dye.png" width="32"> | | | **Frost Scroll** |
+| | | | | |
+
+### Frost Walker Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_frost_walker.png" width="32"> |
+| | <img src="imgs/cyan_dye.png" width="32"> | | | **Frost Walker Scroll** |
+| | | | | |
+
+### Heal Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_heal.png" width="32"> |
+| | <img src="imgs/pink_dye.png" width="32"> | | | **Heal Scroll** |
+| | | | | |
+
+### Breaker Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_breaker.png" width="32"> |
+| | <img src="imgs/gray_dye.png" width="32"> | | | **Breaker Scroll** |
+| | | | | |
+
+### Breathe Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_breathe.png" width="32"> |
+| | <img src="imgs/white_dye.png" width="32"> | | | **Breathe Scroll** |
+| | | | | |
+
+### Cleanse Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_cleanse.png" width="32"> |
+| | <img src="imgs/lime_dye.png" width="32"> | | | **Cleanse Scroll** |
+| | | | | |
+
+### Fertilize Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_fertilize.png" width="32"> |
+| | <img src="imgs/green_dye.png" width="32"> | | | **Fertilize Scroll** |
+| | | | | |
+
+### Light Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_light.png" width="32"> |
+| | <img src="imgs/yellow_dye.png" width="32"> | | | **Light Scroll** |
+| | | | | |
+
+### Mend Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_mend.png" width="32"> |
+| | <img src="imgs/magenta_dye.png" width="32"> | | | **Mend Scroll** |
+| | | | | |
+
+### Reach Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_reach.png" width="32"> |
+| | <img src="imgs/purple_dye.png" width="32"> | | | **Reach Scroll** |
+| | | | | |
+
+### Silence Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_silence.png" width="32"> |
+| | <img src="imgs/black_dye.png" width="32"> | | | **Silence Scroll** |
+| | | | | |
+
+### Stabilize Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_stabilize.png" width="32"> |
+| | <img src="imgs/brown_dye.png" width="32"> | | | **Stabilize Scroll** |
+| | | | | |
+
+### Stonebind Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_stonebind.png" width="32"> |
+| | <img src="imgs/light_gray_dye.png" width="32"> | | | **Stonebind Scroll** |
+| | | | | |
+
+### Ward Scroll
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_ward.png" width="32"> |
+| | <img src="imgs/cyan_dye.png" width="32"> | | | **Ward Scroll** |
+| | | | | |
+
+</details>
 
 ---
 
@@ -90,19 +211,39 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 | <img src="imgs/leather.png" width="32"> | <img src="imgs/book.png" width="32"> | <img src="imgs/leather.png" width="32"> | | **Grimório (Tier 1)** |
 | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | | |
 
-### Aprimoramento de Magias (Tier 5)
-*Exemplo base para aprimorar os Grimórios.*
+<details>
+<summary><b>Clique para expandir todos os Upgrades de Grimório (Tier 2-5)</b></summary>
+<br>
 
+### Grimório (Tier 2)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | | <img src="imgs/grimoire_2.png" width="32"> |
+| <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/grimoire_1.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | | **Grimório (Tier 2)** |
+| <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | | |
+
+### Grimório (Tier 3)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/quartz.png" width="32"> | <img src="imgs/quartz.png" width="32"> | <img src="imgs/quartz.png" width="32"> | | <img src="imgs/grimoire_3.png" width="32"> |
+| <img src="imgs/quartz.png" width="32"> | <img src="imgs/grimoire_2.png" width="32"> | <img src="imgs/quartz.png" width="32"> | | **Grimório (Tier 3)** |
+| <img src="imgs/quartz.png" width="32"> | <img src="imgs/quartz.png" width="32"> | <img src="imgs/quartz.png" width="32"> | | |
+
+### Grimório (Tier 4)
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/amethyst_shard.png" width="32"> | | <img src="imgs/grimoire_4.png" width="32"> |
+| <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/grimoire_3.png" width="32"> | <img src="imgs/amethyst_shard.png" width="32"> | | **Grimório (Tier 4)** |
+| <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/amethyst_shard.png" width="32"> | <img src="imgs/amethyst_shard.png" width="32"> | | |
+
+### Grimório (Tier 5)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | <img src="imgs/grimoire_5.png" width="32"> |
 | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/grimoire_4.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | **Grimório (Tier 5)** |
 | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | |
 
-* **Aprimorador Tier 2:** Poeira de Glowstone
-* **Aprimorador Tier 3:** Quartzo
-* **Aprimorador Tier 4:** Fragmento de Ametista
-* **Aprimorador Tier 5:** Fragmento de Eco (Echo Shard)
+</details>
 
 ---
 
