@@ -6,20 +6,20 @@ Este guia contém todas as receitas de criação (crafting) disponíveis no mod 
 
 ### Mesa Arcana (Arcane Smithing Table)
 O bloco essencial para inscrever e aprimorar Runas e Grimórios.
-*(W = Tábua de Madeira (qualquer), R = Runa (Qualquer Nível/Vazia ou Inscrita))*
-|   |   |   |
-|:---:|:---:|:---:|
-| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> |   |
-| **W** | **W** |   |
-| **W** | **W** |   |
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> | | | **Mesa Arcana** |
+| **[Tábua]** | **[Tábua]** | | | |
+| **[Tábua]** | **[Tábua]** | | | |
 
 ### Âncora do Lar (Home Anchor)
-*(R = Runa, E = Pérola do Fim (Ender Pearl))*
-|   |   |   |
-|:---:|:---:|:---:|
-|   | <img src="imgs/rune.png" width="32"> |   |
-| <img src="imgs/rune.png" width="32"> | **E** | <img src="imgs/rune.png" width="32"> |
-|   | <img src="imgs/rune.png" width="32"> |   |
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/rune.png" width="32"> | | | **Âncora do Lar** |
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/ender_pearl.png" width="32"> | <img src="imgs/rune.png" width="32"> | | |
+| | <img src="imgs/rune.png" width="32"> | | | |
 
 ---
 
@@ -27,36 +27,37 @@ O bloco essencial para inscrever e aprimorar Runas e Grimórios.
 As Runas Brutas devem ser cozidas (assadas) numa **Alta Fornalha (Blast Furnace)** para se tornarem **Runas Vazias** (Empty Runes) e poderem ser utilizadas para carregar feitiços.
 
 ### Runa Bruta Tier 1 (Crude Rune T1)
-*(C = Bola de Argila, G = Poeira de Glowstone)*
-|   |   |   |
-|:---:|:---:|:---:|
-| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
-| <img src="imgs/glow_stone.png" width="32"> |   | <img src="imgs/glow_stone.png" width="32"> |
-| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
 
-### Runa Bruta Tiers 2 ao 5
-*(M = Material Catalisador, C = Runa Bruta do Tier Anterior)*
-|   |   |   |
-|:---:|:---:|:---:|
-|   | **M** |   |
-| **M** | <img src="imgs/rune_crude.png" width="32"> | **M** |
-|   | **M** |   |
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/glow_stone.png" width="32"> | | <img src="imgs/glow_stone.png" width="32"> | | **Runa Bruta (Tier 1)** |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> | | |
 
-* **Catalisador Tier 2:** Quartzo Nether (`Q`)
-* **Catalisador Tier 3:** Fragmento de Ametista (`A`)
-* **Catalisador Tier 4:** Esmeralda (`E`)
-* **Catalisador Tier 5:** Estrela do Nether (`N`)
+### Runa Bruta Tiers 5
+*Exemplo prático simulando o upgrade de Tiers usando o Catalisador envolta da Runa anterior.*
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/nether_star.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/nether_star.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T4)* | <img src="imgs/nether_star.png" width="32"> | | **Runa Bruta (Tier 5)** |
+| | <img src="imgs/nether_star.png" width="32"> | | | |
+
+* **Catalisador Tier 2:** Quartzo Nether
+* **Catalisador Tier 3:** Fragmento de Ametista
+* **Catalisador Tier 4:** Esmeralda
+* **Catalisador Tier 5:** Estrela do Nether
 
 ---
 
 ## 📜 Pergaminhos de Feitiço (Scrolls)
 Os pergaminhos contém o vetor puro do feitiço sendo escritos na folha através de Corantes base.
-*(P = Papel, I = Bolsa de Tinta, F = Pena, X = Corante)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **P** | **I** | **F** |
-|   | **X** |   |
-|   |   |   |
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| **[Papel]** | **[Bolsa de Tinta]** | **[Pena]** | | <img src="imgs/scroll_fire.png" width="32"> |
+| | **[Corante]** | | | **Pergaminho de Feitiço** |
+| | | | | |
 
 * **Fire Scroll:** Corante Vermelho
 * **Fire Friend Scroll:** Corante Laranja
@@ -82,20 +83,21 @@ Os pergaminhos contém o vetor puro do feitiço sendo escritos na folha através
 Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atua como matriz das magias para a Mesa Arcana.
 
 ### Grimório Nível 1 (Tier 1)
-*(L = Couro, B = Livro Comum)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **L** | **L** | **L** |
-| **L** | **B** | **L** |
-| **L** | **L** | **L** |
 
-### Aprimoramento de Magias - Grimórios Tiers 2 ao 5
-*(M = Catalisador de Evolução, B = Grimório do Nível/Tier Anterior)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **M** | **M** | **M** |
-| **M** | <img src="imgs/grimoire_1.png" width="32"> | **M** |
-| **M** | **M** | **M** |
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| **[Couro]** | **[Couro]** | **[Couro]** | | <img src="imgs/grimoire_1.png" width="32"> |
+| **[Couro]** | **[Livro]** | **[Couro]** | | **Grimório (Tier 1)** |
+| **[Couro]** | **[Couro]** | **[Couro]** | | |
+
+### Aprimoramento de Magias (Tier 5)
+*Exemplo base para aprimorar os Grimórios.*
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | <img src="imgs/grimoire_5.png" width="32"> |
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/grimoire_4.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | **Grimório (Tier 5)** |
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | |
 
 * **Aprimorador Tier 2:** Poeira de Glowstone
 * **Aprimorador Tier 3:** Quartzo
@@ -106,11 +108,12 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 
 ## 🪄 Varinhas (Wands)
 Fabricadas com haste central condutora, são o condutor focal por onde escoará o feitiço presente na Runa.
-*(M = Material do Topo, S = Graveto (Stick))*
-|   |   |   |
-|:---:|:---:|:---:|
-|   |   | **M** |
-|   | **S** |   |
-| **S** |   |   |
+*Exemplo: Varinha de Diamante*
 
-* **Materiais (`M`):** Sílex (Flint), Barra de Cobre, Barra de Ferro, Barra de Ouro, Diamante, Esmeralda, Barra de Netherite.
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | | **[Diamante]** | | <img src="imgs/diamond_wand.png" width="32"> |
+| | **[Graveto]** | | | **Varinha de Diamante** |
+| **[Graveto]** | | | | |
+
+* **Materiais Alternativos:** Sílex (Flint), Barra de Cobre, Barra de Ferro, Barra de Ouro, Diamante, Esmeralda, Barra de Netherite.

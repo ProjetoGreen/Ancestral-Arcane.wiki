@@ -6,21 +6,21 @@ This guide contains all the crafting recipes available in the Ancestral Arcane m
 
 ### Arcane Smithing Table
 The core block to inscribe magic and upgrade runes.
-*(W = Planks, R = Rune (Any type))*
-|   |   |   |
-|:---:|:---:|:---:|
-| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> |   |
-| **W** | **W** |   |
-| **W** | **W** |   |
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> | | | **Arcane Smithing Table** |
+| **[Planks]** | **[Planks]** | | | |
+| **[Planks]** | **[Planks]** | | | |
 
 ### Home Anchor
 A mystical anchor for specific teleportation or home bindings.
-*(R = Rune, E = Ender Pearl)*
-|   |   |   |
-|:---:|:---:|:---:|
-|   | <img src="imgs/rune.png" width="32"> |   |
-| <img src="imgs/rune.png" width="32"> | **E** | <img src="imgs/rune.png" width="32"> |
-|   | <img src="imgs/rune.png" width="32"> |   |
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/rune.png" width="32"> | | | **Home Anchor** |
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/ender_pearl.png" width="32"> | <img src="imgs/rune.png" width="32"> | | |
+| | <img src="imgs/rune.png" width="32"> | | | |
 
 ---
 
@@ -28,36 +28,37 @@ A mystical anchor for specific teleportation or home bindings.
 Crude Runes must be smelted in a **Blast Furnace** to turn them into usable **Empty Runes**.
 
 ### Crude Rune (Tier 1)
-*(C = Clay Ball, G = Glowstone Dust)*
-|   |   |   |
-|:---:|:---:|:---:|
-| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
-| <img src="imgs/glow_stone.png" width="32"> |   | <img src="imgs/glow_stone.png" width="32"> |
-| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
 
-### Crude Rune (Tier 2 to 5)
-*(M = Catalyst Material, C = Previous Tier Crude Rune)*
-|   |   |   |
-|:---:|:---:|:---:|
-|   | **M** |   |
-| **M** | <img src="imgs/rune_crude.png" width="32"> | **M** |
-|   | **M** |   |
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/glow_stone.png" width="32"> | | <img src="imgs/glow_stone.png" width="32"> | | **Crude Rune (Tier 1)** |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> | | |
 
-* **Tier 2 Catalyst:** Quartz (`Q`)
-* **Tier 3 Catalyst:** Amethyst Shard (`A`)
-* **Tier 4 Catalyst:** Emerald (`E`)
-* **Tier 5 Catalyst:** Nether Star (`N`)
+### Crude Rune (Tier 5)
+*Example pattern for upgrading Crude Runes. The catalyst surrounds the previous tier rune.*
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| | <img src="imgs/nether_star.png" width="32"> | | | <img src="imgs/rune_crude.png" width="32"> |
+| <img src="imgs/nether_star.png" width="32"> | <img src="imgs/rune_crude.png" width="32"><br>*(T4)* | <img src="imgs/nether_star.png" width="32"> | | **Crude Rune (Tier 5)** |
+| | <img src="imgs/nether_star.png" width="32"> | | | |
+
+* **Tier 2 Catalyst:** Quartz
+* **Tier 3 Catalyst:** Amethyst Shard
+* **Tier 4 Catalyst:** Emerald
+* **Tier 5 Catalyst:** Nether Star
 
 ---
 
 ## 📜 Scrolls
 Scrolls are the raw, chaotic knowledge of magic. They are crafted by writing intention with specific dyes.
-*(P = Paper, I = Ink Sac, F = Feather, X = Dye)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **P** | **I** | **F** |
-|   | **X** |   |
-|   |   |   |
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| **[Paper]** | **[Ink Sac]** | **[Feather]** | | <img src="imgs/scroll_fire.png" width="32"> |
+| | **[Dye]** | | | **Spell Scroll** |
+| | | | | |
 
 * **Fire Scroll:** Red Dye
 * **Fire Friend Scroll:** Orange Dye
@@ -83,20 +84,21 @@ Scrolls are the raw, chaotic knowledge of magic. They are crafted by writing int
 Grimoires store your scrolls in a stable format to be used in the Arcane Smithing Table.
 
 ### Grimoire I (Tier 1)
-*(L = Leather, B = Book)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **L** | **L** | **L** |
-| **L** | **B** | **L** |
-| **L** | **L** | **L** |
 
-### Upgrading Grimoires (Tiers 2 to 5)
-*(M = Upgrade Catalyst, B = Previous Tier Grimoire)*
-|   |   |   |
-|:---:|:---:|:---:|
-| **M** | **M** | **M** |
-| **M** | <img src="imgs/grimoire_1.png" width="32"> | **M** |
-| **M** | **M** | **M** |
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| **[Leather]** | **[Leather]** | **[Leather]** | | <img src="imgs/grimoire_1.png" width="32"> |
+| **[Leather]** | **[Book]** | **[Leather]** | | **Grimoire (Tier 1)** |
+| **[Leather]** | **[Leather]** | **[Leather]** | | |
+
+### Upgrading Grimoires (Tier 5)
+*Example pattern for upgrading Grimoires.*
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | <img src="imgs/grimoire_5.png" width="32"> |
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/grimoire_4.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | **Grimoire (Tier 5)** |
+| <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | <img src="imgs/echo_shard.png" width="32"> | | |
 
 * **Tier 2 Catalyst:** Glowstone Dust
 * **Tier 3 Catalyst:** Quartz
@@ -107,11 +109,12 @@ Grimoires store your scrolls in a stable format to be used in the Arcane Smithin
 
 ## 🪄 Wands
 Wands are the conduits used to hold an Inscribed Rune and cast its spell.
-*(M = Handle Material, S = Stick)*
-|   |   |   |
-|:---:|:---:|:---:|
-|   |   | **M** |
-|   | **S** |   |
-| **S** |   |   |
+*Example: Diamond Wand*
+
+| | | | ➡️ | Result |
+|:---:|:---:|:---:|:---:|:---:|
+| | | **[Diamond]** | | <img src="imgs/diamond_wand.png" width="32"> |
+| | **[Stick]** | | | **Diamond Wand** |
+| **[Stick]** | | | | |
 
 * **Materials:** Flint, Copper Ingot, Iron Ingot, Gold Ingot, Diamond, Emerald, Netherite Ingot.
