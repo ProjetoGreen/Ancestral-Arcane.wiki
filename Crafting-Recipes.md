@@ -9,7 +9,7 @@ The core block to inscribe magic and upgrade runes.
 *(W = Planks, R = Rune (Any type))*
 |   |   |   |
 |:---:|:---:|:---:|
-| **R** | **R** |   |
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> |   |
 | **W** | **W** |   |
 | **W** | **W** |   |
 
@@ -18,9 +18,9 @@ A mystical anchor for specific teleportation or home bindings.
 *(R = Rune, E = Ender Pearl)*
 |   |   |   |
 |:---:|:---:|:---:|
-|   | **R** |   |
-| **R** | **E** | **R** |
-|   | **R** |   |
+|   | <img src="imgs/rune.png" width="32"> |   |
+| <img src="imgs/rune.png" width="32"> | **E** | <img src="imgs/rune.png" width="32"> |
+|   | <img src="imgs/rune.png" width="32"> |   |
 
 ---
 
@@ -31,16 +31,16 @@ Crude Runes must be smelted in a **Blast Furnace** to turn them into usable **Em
 *(C = Clay Ball, G = Glowstone Dust)*
 |   |   |   |
 |:---:|:---:|:---:|
-| **C** | **G** | **C** |
-| **G** |   | **G** |
-| **C** | **G** | **C** |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
+| <img src="imgs/glow_stone.png" width="32"> |   | <img src="imgs/glow_stone.png" width="32"> |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
 
 ### Crude Rune (Tier 2 to 5)
 *(M = Catalyst Material, C = Previous Tier Crude Rune)*
 |   |   |   |
 |:---:|:---:|:---:|
 |   | **M** |   |
-| **M** | **C** | **M** |
+| **M** | <img src="imgs/rune_crude.png" width="32"> | **M** |
 |   | **M** |   |
 
 * **Tier 2 Catalyst:** Quartz (`Q`)
@@ -95,7 +95,7 @@ Grimoires store your scrolls in a stable format to be used in the Arcane Smithin
 |   |   |   |
 |:---:|:---:|:---:|
 | **M** | **M** | **M** |
-| **M** | **B** | **M** |
+| **M** | <img src="imgs/grimoire_1.png" width="32"> | **M** |
 | **M** | **M** | **M** |
 
 * **Tier 2 Catalyst:** Glowstone Dust

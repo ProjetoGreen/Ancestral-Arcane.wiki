@@ -9,7 +9,7 @@ O bloco essencial para inscrever e aprimorar Runas e Grimórios.
 *(W = Tábua de Madeira (qualquer), R = Runa (Qualquer Nível/Vazia ou Inscrita))*
 |   |   |   |
 |:---:|:---:|:---:|
-| **R** | **R** |   |
+| <img src="imgs/rune.png" width="32"> | <img src="imgs/rune.png" width="32"> |   |
 | **W** | **W** |   |
 | **W** | **W** |   |
 
@@ -17,9 +17,9 @@ O bloco essencial para inscrever e aprimorar Runas e Grimórios.
 *(R = Runa, E = Pérola do Fim (Ender Pearl))*
 |   |   |   |
 |:---:|:---:|:---:|
-|   | **R** |   |
-| **R** | **E** | **R** |
-|   | **R** |   |
+|   | <img src="imgs/rune.png" width="32"> |   |
+| <img src="imgs/rune.png" width="32"> | **E** | <img src="imgs/rune.png" width="32"> |
+|   | <img src="imgs/rune.png" width="32"> |   |
 
 ---
 
@@ -30,16 +30,16 @@ As Runas Brutas devem ser cozidas (assadas) numa **Alta Fornalha (Blast Furnace)
 *(C = Bola de Argila, G = Poeira de Glowstone)*
 |   |   |   |
 |:---:|:---:|:---:|
-| **C** | **G** | **C** |
-| **G** |   | **G** |
-| **C** | **G** | **C** |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
+| <img src="imgs/glow_stone.png" width="32"> |   | <img src="imgs/glow_stone.png" width="32"> |
+| <img src="imgs/clay.png" width="32"> | <img src="imgs/glow_stone.png" width="32"> | <img src="imgs/clay.png" width="32"> |
 
 ### Runa Bruta Tiers 2 ao 5
 *(M = Material Catalisador, C = Runa Bruta do Tier Anterior)*
 |   |   |   |
 |:---:|:---:|:---:|
 |   | **M** |   |
-| **M** | **C** | **M** |
+| **M** | <img src="imgs/rune_crude.png" width="32"> | **M** |
 |   | **M** |   |
 
 * **Catalisador Tier 2:** Quartzo Nether (`Q`)
@@ -94,7 +94,7 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 |   |   |   |
 |:---:|:---:|:---:|
 | **M** | **M** | **M** |
-| **M** | **B** | **M** |
+| **M** | <img src="imgs/grimoire_1.png" width="32"> | **M** |
 | **M** | **M** | **M** |
 
 * **Aprimorador Tier 2:** Poeira de Glowstone
