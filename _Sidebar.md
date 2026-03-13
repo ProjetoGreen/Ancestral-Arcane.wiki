@@ -1,0 +1,5 @@
+* [Home](Home)
+* [The Arcane Smithing Table](Arcane-Smithing-Table)
+* [Runes & Grimoires](Runes-and-Grimoires)
+* [Wands & Casting](Wands-and-Casting)
+* [List of Spells](List-of-Spells)
