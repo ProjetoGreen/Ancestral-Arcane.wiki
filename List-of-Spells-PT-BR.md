@@ -1,66 +1,97 @@
 # Lista de Feitiços (Spells)
 
 No Ancestral Arcane o sistema afasta-se do clássico e abusável de magias que disparam números invisíveis sobre mobs indefinidos. Toda magia retinha uma intenção física no mundo.
-O que criaram foi a tradição de **Magias Deterministas Puras** com atuações de peso: A magia reflete em ação no jogo e impactam e transmutam blocos do cenário como você as canaliza.
+O que criaram foi a tradição de **Magias Deterministas Puras** com atuações de peso: A magia reflete em ação no jogo e impacta materiais e blocos do cenário como você as canaliza.
 
-Cada feitiço está focado numa complexidade arquetípica das vibrações ancestrais, as quais demandam Tiers Essenciais de ressonâncias nas `Empty Runes`. (Feitiços gigantes no Tier 5 exigem Empty Rune Nível 5 Puros e por diante).
+Os Pergaminhos (Scrolls) **não podem ser usados diretamente sozinhos**. Para conjurar magias, eles precisam ser inscritos em um **Grimório** através da Mesa Arcana para passar sua essência para as **Runas Vazias** (Empty Runes) que vão ser colocadas em **Varinhas**. 
 
-### 🔥 Manipular dos Elementos & Utilitárias
+Cada feitiço está focado numa complexidade arquetípica das vibrações ancestrais, as quais demandam Tiers (Níveis) Mínimos de ressonâncias nas `Empty Runes`. Além disso, **a força, duração e o raio de toda magia aumenta drasticamente baseado no Tier da própria Runa onde o Pergaminho for incrustado**.
 
-1. **Fire Spell**
-   * *Ação Rúnica:* Cria uma distorção incendiária rústica jogada fisicamente (bola de chamas focada). Incrível para iniciar conflitos diretos em queimaduras pontuais na oca-alvo que bater, e se incendiar um lenho/bloco ele acenderá um fogo permanente local como um `Ísquero/Pederneira` mágico natural!
-   * *Nível Padrão Ancestral:* Tier 1.
-2. **Fire Friend Spell**
-   * *Ação Rúnica:* Um selo preventor amigável natural! Garante para resistência contra Queimaduras ou Quedas à Lava (imunidade ou Fire Resistance status temporário místico) a quem conjurar este cast, blindando um companheiro vital focado sem danificá-lo se direcionado a alvo pacíficos ou à ti mesmo!
-   * *Nível Padrão Ancestral:* Tier 2.
-3. **Storm Spell**
-   * *Ação Rúnica:* Intenção furiosa pura destilada numa atração bruta da atmosfera: Uma trovoada cai bruscamente na localização física em exata precisão com relâmpago invocável fatiando os céus a sua área-foco!
-   * *Nível Padrão Ancestral:* Tier 3.
-4. **Frost Spell**
-   * *Ação Rúnica:* Manda vibrações subzero pra focar todo o ambiente natural num cone/direção conjurador com dano focal e induzindo letargia aguda em todas presas no foco, que receberá uma fortificada desvantagem natural local e pesada restritiva de moviventos (Slowness natural forte nas pernas gélidas que se recusa a atuar ativamente!).
-   * *Nível Padrão Ancestral:* Tier 2.
-5. **Frost Walker Spell**
-   * *Ação Rúnica:* Dá as leis de manipulações divinas antigas. Garante passivamente nos pés em suas botas as regras rúnicas do encantamento Vanilla de **Frost Walker (Passos Geados)** nos pés abençoando passagens rápidas sobre mares extensos ou fossos mortais se transformar temporariamente a poça gélida estabilizadora temporária de blocos congelantes sob sola que se pisa natural!
-   * *Nível Padrão Ancestral:* Tier 3.
-6. **Heal Spell**
-   * *Ação Rúnica:* Recomeçar do ferimento primitivo focal com curadores em energia luminosa arcana. Proverá recarga contínua temporária reestabelecendo seus corações numa ressurreição em pulso pequeno provendo buff em curadoria (Regeneração contínua leve na vida!).
-   * *Nível Padrão Ancestral:* Tier 2.
-7. **Mend Spell**
-   * *Ação Rúnica:* Inverte a decomposição celular morta restaurando vitalidades nas texturas duras base materiais. Sela com energia durável bruta para emendar toda lasca da ferramenta principal, gastando energia rúnica/Glowstote radiante do Cast sobre ferramentas no **Lado Secundário da Mão/Off Hand**. Cura diretamente sua ferramente da mineração de seu mundo real físico num custo passivo temporal na mágica durável do Vazio. 
-   * *Nível Padrão Ancestral:* Tier 4.
-8. **Cleanse Spell**
-   * *Ação Rúnica:* Lavagem astral ritualista natural da maledicência. Puxa das memórias os status malévolos focados nas artérias venenosas de pragas como Dano (Wither effect/Decadência), Cegueira visual aguda e lentidões. Um lavatório restaurativo que limpa integralmente de imediato você ou outros efeitos tóxicos impuros!
-   * *Nível Padrão Ancestral:* Tier 2.
+### 🔥 Manipulação de Elementos & Proteção
 
-### 🌍 A Transmutadora Lei Física no Restrito Terrestre Naturante 
+1. **Fire Spell (Fogo)**
+   * *Ação Rúnica:* Dispara uma bola elemental de fogo massiva contra alvos ou incendeia blocos permanentes, como pederneira mágica.
+   * *Nível Mínimo:* Tier 1.
+   * *Progressão por Tier:* O Dano Direto da bola de fogo é multiplicado pelo Tier (`Nível x 2` de dano), e a duração da queimadura no alvo aumenta absurdamente (`Nível x 2 Segundos`).
 
-9. **Stabilize Spell**
-    * *Ação Rúnica:* Selo que renega falhas destrutivas criando barreira isolativa estabilizando energia frágil do mundo pra evitar perdas num círculo local seguro em blocos em área estabilizado num circulo anti intromissões caóticas em um selo de restrito natural ou ritualista ativado em bloco perigoso ou entidade em instabilidades de blocos fáceis!
-    * *Nível Padrão Ancestral:* Tier 4.
-10. **Breathe Spell**
-    * *Ação Rúnica:* Filtração de branquias e ar fresco do selo antigo que expande fôlego em águas mortais nas profundidades e mares afogados das masmorras; Respeitando respiração total de duração no efeito místico utilitazador (Water Breating) prolongando vida da oxigenação sob focos oceanico.
-    * *Nível Padrão Ancestral:* Tier 2.
-11. **Fertilize Spell**
-    * *Ação Rúnica:* Uma bênção brutal forçada do florescer vital! Uma varredura numa área circundante a ponta que você apontará sobre o terreno físico da natureza crua induzindo aceleramento natural celular biológico (Como Farelo de osso / Bonemeal em proporção vasta para fazer colheitas crescerem em tempo vital) explodindo seu terreno das colheitadeiras ao pico vegetativo ou forçar mudas a árvores puras crescentes instantaneamente num selo místico só!.
-    * *Nível Padrão Ancestral:* Tier 1.
-12. **Light Spell**
-    * *Ação Rúnica:* Não enxerga nada nas fendas fundas da caverna escura com hordas chegando de abissais mundos sem Tocha natural de lenha bruta física pra segurarem do lado, puxe isso ao lançar pra acender fisicamente blocos temporários invocados suspensos que funcionam irradiando luz como um sol falso nos focados atirados misticamente suspensos fáceis e invisíveis por certo prazo visual do minerador perdido.
-    * *Nível Padrão Ancestral:* Tier 1.
-13. **Breaker Spell**
-    * *Ação Rúnica:* Explode fisicamente com a essência a rigidez dura mineral física num passe rápido direto! Aceta, destrói e fratura atirando numa extração de quebra imediato blocos em foco do seu mundo deixando cair no chão todo recurso minerado ali, pulando lentidão das picaretas primitivas ou atuações repetitivas braçais naturais. Excelente extrator místico rápido a fendas difíceis quebrando um e partnido mineral!
-    * *Nível Padrão Ancestral:* Tier 3.
-14. **Ward Spell**
-    * *Ação Rúnica:* Manifesta uma bolha barreira repelente fortíssima ao choque focal físico de proximidade e segurança vital; uma lei de Newton bruta forçará para afastar entidades repulsivas não bem vindas ao seu solo na redoma em raio místico renegando focado fisicamente em proteção natural jogando ao fundo e negando ataque direto corpo-corpo com uma redoma! (Repulsor/Shield Mágico)
-    * *Nível Padrão Ancestral:* Tier 4.
-15. **Stonebind Spell**
-    * *Ação Rúnica:* Inverte estado molecular térmico intenso; você aponta à poços ardentes mortais incadescentes do núcleo focado derretido terreno na lava crua em rocha negra congelando todo calor transformando para Pedra de Obsidian resistente focada fisicamente num banho do vazio ao longo dos metros transmutados duravelmente sobre blocos no lago derretido ou fundindo lama úmida bruta fisicamente num piscar dos dedos fáceis! 
-    * *Nível Padrão Ancestral:* Tier 3.
-16. **Reach Spell**
-    * *Ação Rúnica:* Extende passivamente restrições das limitações mortais da mão natural física nos atributos internos focados. Estica-se sua mão misticamente esticando sua linha atuações interativa física garantindo longo e inacreditável avanço natural esticado aumentando e prolongado metros extensos sobre onde colocar blocos e atirados fáceis alcançáveis e picaretar locais que seria impossível sem empilhas tijolos longos sobre tudo! (Maior *Block Interaction/Block Break extensor range* temporário místico natural passivo longo vital!).
-    * *Nível Padrão Ancestral:* Tier 2.
-17. **Silence Spell**
-    * *Ação Rúnica:* Um manipulador focale silenciado! Abafe todo esturro físico barulhento ecoado e perturbações das solas vibrantes contra minerais que reagem em ecos da Cidades Antigas ou abismos isolados na terra crua apagando no momento de uso som mudo temporário. Um manto físico protetivo silenciador natural do perigo isolados nos sensores em Skulk da região mística silenciosos absolutos pra furtividade das trevas. 
-    * *Nível Padrão Ancestral:* Tier 4.
+2. **Fire Friend Spell (Resistência)**
+   * *Ação Rúnica:* Um selo amigável! Garante resistência contra chamas ou quedas na lava (imunidade ou status Fire Resistance), blindando a pessoa focada.
+   * *Nível Mínimo:* Tier 2.
+   * *Progressão por Tier:* A duração do efeito multiplica passivamente para `Nível x 30 Segundos`.
 
----
-*(Nota em progressão natural ao sobrevivente do mod da tradições Arcana : Esses os limites brutos representão apenas da exigência focal mínima requerente mística contida e forçada nos Cristais limpos brutos rúnicos (`Empty Runes`) pra cada registro ser contido numa pureza limpa ao fundir usando **Arcane Smithing Table**)*.
+3. **Storm Spell (Tempestade)**
+   * *Ação Rúnica:* Intenção furiosa pura. Invoca um relâmpago brusco direto na localização exata focada rasgando os céus!
+   * *Nível Mínimo:* Tier 3.
+   * *Progressão por Tier:* O dano base mágico é `Nível x 2`. **No Tier 3 ou maior**, o raio atravessará o alvo abertamente caso ele esteja a céu aberto, carbonizando o ambiente.
+
+4. **Frost Spell (Gelo)**
+   * *Ação Rúnica:* Manda vibrações subzero pra focar todo o ambiente induzindo letargia aguda (Slowness forte) e congelando os tendões das vítimas no raio.
+   * *Nível Mínimo:* Tier 2.
+   * *Progressão por Tier:* Amplifica o status de Lentidão para `Tier - 1`, congela em dano real e aumenta o efeito físico temporal de imobilização ao longo do nível extra (`Nível x 3 Segundos`).
+
+5. **Frost Walker Spell (Passos Geados)**
+   * *Ação Rúnica:* Garante passivamente as regras de andar sobre campos líquidos (como o encanto de bota Frost Walker) criando blocos de gelo na superfície da água.
+   * *Nível Mínimo:* Tier 3.
+   * *Progressão por Tier:* Multiplica ativamente o raio, espessura e sustentação do tempo da ponte gélida sobre as águas do mar geradas contra rachaduras rápidas temporais.
+
+6. **Heal Spell (Cura)**
+   * *Ação Rúnica:* Proverá recarga de essência luminosa restabelecendo corações. Puxa energia limpa gerando buffs curativos passivos ao conjurador.
+   * *Nível Mínimo:* Tier 2.
+   * *Progressão por Tier:* Transmuta exatamente `Nível x 2` de Cura (ou 1 coração cheio a mais recebido de imediato a cada upgrade de Tier da Runa).
+
+7. **Mend Spell (Conserto)**
+   * *Ação Rúnica:* Sela com energia mágica crua convertendo-a para emendar qualquer desgaste da ferramenta equipada usando ARC puro em consertos práticos! 
+   * *Nível Mínimo:* Tier 4.
+   * *Progressão por Tier:* Converte absurdos `Nível x 100` de Durabilidade passiva em sua armadura e ferramentas ao realizar consumo temporal denso do selo rúnico!
+
+8. **Cleanse Spell (Limpeza)**
+   * *Ação Rúnica:* Lavagem astral ritualista. Puxa imediatamente todas ameaças como Wither (Decomposição), Veneno Mortal, Lentidões severas! Restaura imediatamente.
+   * *Nível Mínimo:* Tier 2.
+   * *Progressão por Tier:* Diminui ativamente as perdas e penalidades do cast por absorção (reduz o gasto/dano na haste da Runa nos upgrades mais densos no processo absoluto!).
+
+### 🌍 Intervenções Físicas & Terrenos
+
+9. **Stabilize Spell (Barreira Física)**
+    * *Ação Rúnica:* Isolamento total! Cria resistência em alvos aliados minimizando danos contusos externos a golpes.
+    * *Nível Mínimo:* Tier 4.
+    * *Progressão por Tier:* Garante **Resistência Ativa total contra colisão** por brutais `Nível x 10 Segundos` no alvo!
+
+10. **Breathe Spell (Brânquias)**
+    * *Ação Rúnica:* Expande fôlego em águas mortais prolongando oxigenação e explorações num encanto direto aquático.
+    * *Nível Mínimo:* Tier 2.
+    * *Progressão por Tier:* Sustenta e estica por gigantes `Nível x 30 Segundos` a habilidade livre submarina física no foco alvo do mar.
+
+11. **Fertilize Spell (Aprimoramento Celular)**
+    * *Ação Rúnica:* Aceleração biológica em proporções massivas, forçando brotos a virarem colheitas, ou mudas crescerem instantaneamente nas sementes de impacto mágico focado.
+    * *Nível Mínimo:* Tier 1.
+    * *Progressão por Tier:* Aumenta e avoluma drasticamente todo o potencial forçado das áreas de sementes, árvores e brotamentos de ossos (Efeito de área em Bonemeal fortificados!).
+
+12. **Light Spell (Foco Iluminado)**
+    * *Ação Rúnica:* Concede brilho contínuo ao explorador (Night Vision) sobre picos imundos nas densas fendas.
+    * *Nível Mínimo:* Tier 1.
+    * *Progressão por Tier:* Transmuta exatos intensos `Nível x 30 Segundos` contínuos e limpos nas pupilas dos conjuradores em grutas cavernosas obscuras completas.
+
+13. **Breaker Spell (Explosão de Minério)**
+    * *Ação Rúnica:* Destrói imediatamente e fratura de surpresa atirando de chofre direto nos blocos pra se derrubar na hora minério ou madeira rústica! O minerador imediato de pancada da essência pura.
+    * *Nível Mínimo:* Tier 3.
+    * *Progressão por Tier:* Extingue limites duráveis na Força contra Dureza Mineral da Pedra: permitindo esmagamentos mágicos de resistência maiores sem ferramentas adequadas nas paredes abissais.
+
+14. **Ward Spell (Escudo Arcânico)**
+    * *Ação Rúnica:* Redoma vital. Repulsa absorvedora da dor (Absorption magic) provendo proteção dura mágica sem impacto a corpo frágil num campo denso (escudo temporal do corpo vivo contra monstros próximos brutos).
+    * *Nível Mínimo:* Tier 4.
+    * *Progressão por Tier:* Duração escala multiplicada por `Nível x 30 Segundos` com nível ativo do bufador subindo para `Nível - 1` na passividade absorvedora por tempo de magia rúnica pura (+1 Coração Absorbed a cada upgrade)!
+
+15. **Stonebind Spell (Rigidez Sub-zero do Núcleo)**
+    * *Ação Rúnica:* Esfria focos vulcânicos quentes tornando magma ativo inferno num chão limpo endurecido ou lava incandescente num pátio inteiro massivo escuro resfriado da Obsidiana bruta!
+    * *Nível Mínimo:* Tier 3.
+    * *Progressão por Tier:* Amplia enormemente a vastidão transmutada instantaneamente em toda a linha massiva de rios de rocha e magma! Resfriando áreas mais ríspidas dos mares fundidos aos reatores limpos.
+
+16. **Reach Spell (Extensor de Membros de Mão)**
+    * *Ação Rúnica:* Torce manipulações gravitacionais saltando pra pontos absurdos inatingíveis, teletransporte pontual místico puxamento contra o mundo físico pra saltos absurdos a plataformas!
+    * *Nível Mínimo:* Tier 2.
+    * *Progressão por Tier:* Impulso escalado! Maximiza brutamente ativamente toda a linha de raio esticado em metros (Aumentando distâncias limpas para puxo e saltos físicos longos em raios abismais extensoss inatingíveis).
+
+17. **Silence Spell (Abafador Tântrico)**
+    * *Ação Rúnica:* Corta a agressividade, impondo isolador físico absoluto temporal de cansaço extremo e Fraqueza ríspida nos brutos ameaças fáceis do ambiente com o som enfraquecido passivo focando inimigos na fraqueza passiva (Weakness) num mundo calado pra Skulk Sensor se evadir e lutas caírem pela fadiga fofa mística.
+    * *Nível Mínimo:* Tier 4.
+    * *Progressão por Tier:* Adiciona penalidade na agressão para Fraqueza ativa escalada contínua de `Nível x 10 Segundos` no alvo imobilizado por peso a `Nível - 1` ativo abafando reações e forçando passadas macias perdidas extenuantes nos Skulk regionais perdidos pra si!
