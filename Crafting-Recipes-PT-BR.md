@@ -55,7 +55,7 @@ Os pergaminhos contém o vetor puro do feitiço sendo escritos na folha através
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| **[Papel]** | **[Bolsa de Tinta]** | **[Pena]** | | <img src="imgs/scroll_fire.png" width="32"> |
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_fire.png" width="32"> |
 | | **[Corante]** | | | **Pergaminho de Feitiço** |
 | | | | | |
 
@@ -86,9 +86,9 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| **[Couro]** | **[Couro]** | **[Couro]** | | <img src="imgs/grimoire_1.png" width="32"> |
-| **[Couro]** | **[Livro]** | **[Couro]** | | **Grimório (Tier 1)** |
-| **[Couro]** | **[Couro]** | **[Couro]** | | |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | | <img src="imgs/grimoire_1.png" width="32"> |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/book.png" width="32"> | <img src="imgs/leather.png" width="32"> | | **Grimório (Tier 1)** |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | | |
 
 ### Aprimoramento de Magias (Tier 5)
 *Exemplo base para aprimorar os Grimórios.*
@@ -112,8 +112,8 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | | **[Diamante]** | | <img src="imgs/diamond_wand.png" width="32"> |
-| | **[Graveto]** | | | **Varinha de Diamante** |
-| **[Graveto]** | | | | |
+| | | <img src="imgs/diamond.png" width="32"> | | <img src="imgs/diamond_wand.png" width="32"> |
+| | <img src="imgs/stick.png" width="32"> | | | **Varinha de Diamante** |
+| <img src="imgs/stick.png" width="32"> | | | | |
 
 * **Materiais Alternativos:** Sílex (Flint), Barra de Cobre, Barra de Ferro, Barra de Ouro, Diamante, Esmeralda, Barra de Netherite.

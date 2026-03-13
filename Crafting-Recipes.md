@@ -56,7 +56,7 @@ Scrolls are the raw, chaotic knowledge of magic. They are crafted by writing int
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
-| **[Paper]** | **[Ink Sac]** | **[Feather]** | | <img src="imgs/scroll_fire.png" width="32"> |
+| <img src="imgs/paper.png" width="32"> | <img src="imgs/ink_sac.png" width="32"> | <img src="imgs/feather.png" width="32"> | | <img src="imgs/scroll_fire.png" width="32"> |
 | | **[Dye]** | | | **Spell Scroll** |
 | | | | | |
 
@@ -87,9 +87,9 @@ Grimoires store your scrolls in a stable format to be used in the Arcane Smithin
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
-| **[Leather]** | **[Leather]** | **[Leather]** | | <img src="imgs/grimoire_1.png" width="32"> |
-| **[Leather]** | **[Book]** | **[Leather]** | | **Grimoire (Tier 1)** |
-| **[Leather]** | **[Leather]** | **[Leather]** | | |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | | <img src="imgs/grimoire_1.png" width="32"> |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/book.png" width="32"> | <img src="imgs/leather.png" width="32"> | | **Grimoire (Tier 1)** |
+| <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | <img src="imgs/leather.png" width="32"> | | |
 
 ### Upgrading Grimoires (Tier 5)
 *Example pattern for upgrading Grimoires.*
@@ -113,8 +113,8 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
-| | | **[Diamond]** | | <img src="imgs/diamond_wand.png" width="32"> |
-| | **[Stick]** | | | **Diamond Wand** |
-| **[Stick]** | | | | |
+| | | <img src="imgs/diamond.png" width="32"> | | <img src="imgs/diamond_wand.png" width="32"> |
+| | <img src="imgs/stick.png" width="32"> | | | **Diamond Wand** |
+| <img src="imgs/stick.png" width="32"> | | | | |
 
 * **Materials:** Flint, Copper Ingot, Iron Ingot, Gold Ingot, Diamond, Emerald, Netherite Ingot.
