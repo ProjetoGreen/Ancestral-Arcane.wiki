@@ -1,34 +1,145 @@
-# Varinhas e Conjuração (Wands & Casting)
+# Varinhas e Conjuracao
 
-Feitiços complexos amarrados numa pedra inerte (`Inscribed Rune`) necessitam de um catalisador condutor natural ou metálico para emitirem sua onda cósmica sobre as leis físicas do Minecraft. É pra isso que as **Varinhas** existem no mod de Ancestral Arcane.
+Esta pagina descreve a direcao planejada de identidade e balanceamento das varinhas na wiki. A parte de crafting fica separada em [Receitas de Criacao (Crafting)](Crafting-Recipes-PT-BR).
 
-## 🪄 Material e Estruturas da Varinha
+## Wand Tiers
 
-Longe dos cajados imensos espalhafatosos e de cristais gigantes focais das ficções ocidentais, a tradição pede uma ferramenta concisa moldada a partir de vetores metálicos primitivos presentes sob a superfície. As varinhas fornecem diferentes ritmos para segurar durabilidade ou resistências menores contra magias rúnicas pesadas. 
+As varinhas sao definidas pelo material do catalisador.
 
-Você poderá produzir condutores mágicos do tipo:
-* **Flint Wand** (A mais mundana forma, sílex básico).
-* **Copper Wand** (Básico contato condutor do Raio/Cobre Vanilla).
-* **Iron Wand** (Resistente estavelmente e duradouro).
-* **Golden Wand** (Excelente canalizador místico intrínseco com falhas de resistência em atrito a força física).
-* **Diamond Wand** (Potencializa precisão na condução arcana mágica na runa com firmeza máxima temporal).
-* **Emerald Wand** (Concentração voltada no comércio arcano base natural).
-* **Netherite Wand** (Feito a base dos destroços abissais resistentes as intensas chamas mundanas. Potência suprema do jogo final durável).
+O material define:
 
-### Acabamentos em Couro (`Leather Grip`)
-Você poderá reforçar e melhorar o tempo de conjuração bruto da magia sem dores manuais melhorando a base natural do cajadinho por enforcar as pontas duras pela receita que adiciona o couro enrolado firmemente como alça, chamado de revestimento na área tátil, provendo um visual marcante da elite e facilidade de pegada do canalizador na mão esquerda: **Leather Grip Wand**.
+- eficiencia da canalizacao
+- afinidade magica
+- tolerancia a impureza (`reuse`)
+- estabilidade do cast
 
-## ✨ Equipando uma Runa na Varinha
-O catalisador não fará mágica de verdade por ele mesmo sozinho até estar com a mente de uma magia focada e imbuída da sua força natural encravada numa pedra intencional.
-*(Nota em Mecânica do Mod: Você precisará posicionar fisicamente as energias do mod associando dentro do Craft de inventário o catalisar (Varinha) na janela respectiva junto da munição vital, Runa Mágica Pronta e Carregada)*.
+## Tabela de Tiers
 
-## 🎯 Canais e Conjuração Atuante no Mundo In-Game
+| Tier | Wand | Canalizacao | Reuse | Afinidade |
+|:---:|:---|:---:|:---:|:---|
+| I | `flint_wand` | `70%` | `5` | fogo |
+| II | `copper_wand` | `80%` | `4` | eletricidade |
+| III | `iron_wand` | `85%` | `3` | neutro |
+| IV | `golden_wand` | `95%` | `3` | neutro |
+| V | `diamond_wand` | `100%` | `1` | block breaker |
+| V | `emerald_wand` | `100%` | `1` | heal |
+| V | `netherite_wand` | `100%` | `1` | eletricidade |
 
-A Arcane não atua como tiros mecânicos vazios no vazio com 1 tick de clique repetitivo (spam); o verdadeiro portador retém uma **Intenção focada**.
+Diamante, Esmeralda e Netherite formam os tres caminhos de varinha de alto nivel: mesma canalizacao maxima, especialidades diferentes.
 
-Sempre que puxar as intenções elementais num gatilho na Varinha, você interagirá com as visualizações intuitivas puras da mágica num sistema focado **Casting HUD** introduzido sobre as opções básicas de UI natural do jogo:
+## O Que Cada Atributo Faz
 
-1. **Intenção Base e Enchendo o Carga (`Casting`):** Empunhando-a e segurando ativamente a tela através de Clique de Aceleração com a varinha focada munida; uma barra de carregamento dinâmica emergirá em sintonia focada exibindo que o encantamento mágico ancestral de dentro dessa arma obedece o seu esforço gradual da energia sendo focada pra ser lançada contra fisicalidade do mundo terreno.
-- Cada feitço no Ancestral Arcane demandará níveis de "Atenção Tátil Concentradas", então Tier alto exigirá uma cast bar que correrá em tempos diferentes da magia menor dependendo das intenções de manipulações de tempo (Níveis/Tiers menores de pedra são mais rápidos - Niveis pesados levam um momento vital intenso).
-2. **Desencadeando no Soltar (`Release`):** Enchendo completamente você destilará no mundo a força rúnica disparando toda aquela luz canalizada da Glowstone como efeitos mágicos ao feitiço programado na Runa Pura.
-3. **Resfriar a Essência Elementar Interna (O `Cooldown`):** Um limite natural ancestral existe; nenhuma ferramenta morta e física que canalizou as intenções rústicas primais dos sábios ancestrais perigosas tem fôlego perpétuo seguido. O uso exige uma "Resfriada" ou recuperação natural de ressonância. Terminado de desatar o feitiço no espaço sideral um pequeno timer preencherá e avisará o recarregamento na mesma barra na tela; o cajadinho da varinha e você estarão prontos de novo apenas na liberação deste tempo de refração natural visualizado intuitivamente sobre tudo!
+### Canalizacao
+
+Canalizacao e o multiplicador aplicado ao poder da runa.
+
+Exemplo:
+
+```text
+runa dano = 10
+
+flint (70%)
+-> dano real = 7
+
+netherite (100%)
+-> dano real = 10
+```
+
+### Reuse
+
+Reuse representa quanto dirty a runa aguenta antes de perder nivel.
+
+| Material | Limite de dirty |
+|:---|:---:|
+| flint | `5` |
+| copper | `4` |
+| iron | `3` |
+| gold | `3` |
+| diamond | `1` |
+| emerald | `1` |
+| netherite | `1` |
+
+### Afinidade
+
+Algumas varinhas sao pensadas para funcionar melhor com certas familias de spell.
+
+| Wand | Bonus |
+|:---|:---|
+| flint | fire spells |
+| copper | storm spells |
+| diamond | breaker |
+| emerald | heal |
+| netherite | storm |
+
+Isso pode reduzir:
+
+- custo
+- cast time
+- dirty gain
+
+## Upgrade com Empunhadura de Couro
+
+Cada varinha base pode ter:
+
+`_wand_leather_grip`
+
+Isso representa:
+
+- melhor ergonomia
+- cast mais estavel
+
+Efeito sugerido:
+
+- `-10%` cast time
+- `+1` reuse
+
+## Visuais de Carga do Cast
+
+Os sprites da varinha tambem ajudam o jogador a perceber o carregamento durante a conjuracao.
+
+*Exemplo: estados de cast da Varinha de Diamante*
+
+| Idle | A | B | C | D |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/wands/diamond_wand.png" width="32"> | <img src="imgs/wands/diamond_wand_cast_a.png" width="32"> | <img src="imgs/wands/diamond_wand_cast_b.png" width="32"> | <img src="imgs/wands/diamond_wand_cast_c.png" width="32"> | <img src="imgs/wands/diamond_wand_cast_d.png" width="32"> |
+
+- `A`: carga inicial
+- `B`: carga aumentando
+- `C`: carga alta
+- `D`: carga maxima / pronto para soltar
+
+A mesma logica visual existe para os outros materiais de varinha, ajudando o player a entender se o cast ainda esta carregando.
+
+## Limite de Espera do Cast
+
+Depois de chegar ao ultimo estagio de carga, o cast nao deve poder ficar esperando para sempre.
+
+Comportamento planejado:
+
+- a varinha pode ficar um curto tempo na carga maxima
+- depois dessa janela de espera, o feitiço deve ser solto ou colapsar
+- isso evita pre-charge infinito sem risco antes do lancamento
+
+Na pratica, o estado `D` passa a significar tanto "carga maxima" quanto "solte logo".
+
+## Leitura Simples
+
+| Tier | Filosofia |
+|:---|:---|
+| Flint | magia primitiva |
+| Copper | descoberta eletrica |
+| Iron | magia estavel |
+| Gold | canalizacao refinada |
+| Diamond | precisao |
+| Emerald | vida |
+| Netherite | magia absoluta |
+
+## Nota Sobre o Codigo Atual
+
+O codigo atual ainda nao aplica todo o comportamento acima. Esta pagina registra a direcao de balanceamento pretendida para a proxima fase de implementacao.
+
+## Veja Tambem
+
+- [Receitas de Criacao (Crafting)](Crafting-Recipes-PT-BR)
+- [Mesa de Forja Arcana](Arcane-Smithing-Table-PT-BR)
+- [Lista de Feiticos](List-of-Spells-PT-BR)

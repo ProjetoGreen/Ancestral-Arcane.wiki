@@ -1,42 +1,98 @@
 # The Arcane Smithing Table
 
-The **Arcane Smithing Table** is the heart of the Ancestral Arcane mod. It is where you will forge your spells, upgrade your runes, and manage your magical arsenal.
+The Arcane Smithing Table is the central workstation of Ancestral Arcane. It starts at **table level 1** and handles grimoire inscription, rune inscription, rune upgrades, wand binding, wand unbinding, and forgotten-book recovery.
 
-## 🔨 Crafting the Table
+## Interface
 
-To begin your journey into the arcane, you first need to construct the Arcane Smithing Table.
+The table uses:
 
-*(Recipe: Place a Smithing Table in the center, surrounded by relevant arcane materials based on your mod's recipe).*
+- **Input 1:** Base item
+- **Input 2:** Secondary item
+- **Input 3:** Material or catalyst
+- **Output:** Result item or upgrade confirmation
 
-## ⚙️ How it Works
+## Table Level Upgrades
 
-The Arcane Smithing Table has a unique interface featuring:
-* **Input Slots (Left & Middle):** Where you place your Runes, Grimoires, or Forgotten Magic Books.
-* **Catalyst Slot (Right):** Where you place your reagent or catalyst (often Glowstone Dust, Dyes, or upgrade materials).
-* **Output Slot:** The final result of your arcane combination.
+Each placed table tracks its own level from **1 to 5**.
 
-### Upgrading the Table (Tiers)
-The Arcane Smithing Table itself does not have a "block tier", but it processes Runes and Grimoires from **Tier 1 to Tier 5**. Higher-tier magic requires better materials and more Glowstone dust to recharge.
+- **Level 1 -> 2:** `2 Amethyst Shards + 4 Copper Ingots`
+- **Level 2 -> 3:** `2 Echo Shards + 4 Iron Ingots`
+- **Level 3 -> 4:** `1 Chorus Flower + 4 Gold Ingots`
+- **Level 4 -> 5:** `2 Netherite Scrap + 2 Echo Shards`
 
-## ✨ Key Functions
+When the recipe is valid, the output slot shows a confirmation item. Taking it applies the upgrade.
 
-### 1. Inscribing a Spell
-To bind a spell to a Rune, you need an **Empty Rune** and a **Spell Grimoire**.
-* **Slot 1:** Empty Rune (Tier X)
-* **Slot 2:** Spell Grimoire (Tier X)
-* **Slot 3:** *(Empty)*
-* **Result:** Inscribed Rune (ready to be placed into a Wand).
+## Supported Operations
 
-### 2. Upgrading a Rune
-You can upgrade an empty rune with specific catalysts to increase its potency or change its casting nature.
-* **Slot 1:** Empty Rune (Tier X)
-* **Slot 2:** *(Empty)*
-* **Slot 3:** Catalyst Material (e.g., Blaze Powder for Fire enhancements)
-* **Result:** Upgraded Empty Rune.
+### 1. Scroll -> Spell Grimoire
 
-### 3. Recharging a Forgotten Magic Book
-When a Spell Grimoire runs out of uses, it degrades into a **Forgotten Magic Book** and drops down one Tier. You can restore this lost knowledge using Glowstone Dust.
-* **Slot 1:** Forgotten Magic Book (Tier X)
-* **Slot 2:** *(Empty)*
-* **Slot 3:** Glowstone Dust (Quantity depends on Tier Level: Tier 1 = 8 dust, others = Tier * 16 dust)
-* **Result:** A fully charged Spell Grimoire.
+Place an **Empty Grimoire** and a **Scroll** in the first two input slots.
+
+- The resulting spell grimoire keeps the empty grimoire's tier.
+- A newly created spell grimoire starts with `tier * 2` uses.
+
+### 2. Spell Grimoire -> Inscribed Rune
+
+Place an **Empty Rune** and a **Spell Grimoire** in the first two input slots.
+
+- Crude runes do not work here; the rune must already be purified.
+- The rune tier must be **greater than or equal to** the grimoire tier.
+- The output rune stores the spell from the grimoire.
+- The inscribed rune starts with:
+  - spell level = grimoire tier
+  - `charges = tier * 10`
+  - `dirty = 0`
+- Each inscription consumes **1 use** from the grimoire.
+
+### 3. Upgrade an Empty Rune
+
+Place an **Empty Rune** in Input 1 and a catalyst in Input 3.
+
+Supported catalysts:
+
+- `Blaze Powder`
+- `Quartz`
+- `Ghast Tear`
+
+Rules:
+
+- Only empty, non-crude runes can be upgraded.
+- A rune can only keep **one upgrade family** at a time.
+- Upgrade level is capped at `min(3, rune tier)`.
+
+### 4. Bind a Rune to a Wand
+
+Place a **Wand** in Input 1 and an **Inscribed Rune** in Input 2.
+
+- The wand must not already contain a rune.
+- The result is the wand with the rune stored inside it.
+
+### 5. Unbind a Wand
+
+Place only a **Wand** in Input 1.
+
+- The output is the wand with no bound rune.
+- The stored rune is returned to the player inventory or dropped if the inventory is full.
+
+### 6. Recover a Forgotten Magic Book
+
+Place a **Forgotten Magic Book** in Input 1 and **Glowstone Dust** in Input 3.
+
+- Tier I costs `8 Glowstone Dust`
+- Tier II+ costs `tier * 16 Glowstone Dust`
+
+Current implementation note:
+
+- The output is an **empty grimoire shell** of the stored tier.
+
+## Current Behavior Notes
+
+- Tier II+ grimoires degrade into a **Forgotten Magic Book** one tier lower when they reach `0` uses.
+- Tier I grimoires currently break down into `8 Glowstone Dust` instead of creating a forgotten book.
+- Table level is stored on the block entity, so different placed tables can be at different levels.
+
+## See Also
+
+- [Crafting Recipes](Crafting-Recipes)
+- [Runes & Grimoires](Runes-and-Grimoires)
+- [Wands & Casting](Wands-and-Casting)

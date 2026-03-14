@@ -1,44 +1,101 @@
 # Runas e Grimórios
 
-No Ancestral Arcane, a mágica está presa em dois formatos físicos principais: as **Runas** (como recipiente de magia) e os **Grimórios** (como os conhecimentos antigos da magia).
+No Ancestral Arcane, a magia passa por duas famílias principais de itens:
 
----
+- **Runas**, que guardam o feitiço que será conjurado
+- **Grimórios**, que guardam o padrão usado para inscrever a runa
 
-## 🪨 Runas (Runes)
+## Progressão das Runas
 
-As Runas atuam como a munição mística encravada na ponta da sua Varinha. São nelas que as Intenções de magia pura fluem como um catalisador pro mundo real. O Nível/Tier da magia exige uma pedra do mesmo peso de pureza.
+### 1. Runas Brutas
 
-### Runas Brutas (Crude Runes)
-Antes que uma pedra possa carregar as leis arcanas da magia intencional, seu centro físico deve ser purificado e moldado apropriadamente.
-As Pedras Brutas são receitas feitas sobre pedras normais combinadas a cristais elementares mundanos na crafting table.
+As **Runas Brutas** são o primeiro estágio da fabricação. Elas existem do **Tier I ao Tier V**.
 
-* **Crude Rune (Tier 1):** Essência crua focada em Cristalitos normais (Ametistas e Corantes).
-* **Crude Rune (Tier 2):** Resiste intenções mais fortes. Misturada com **Quartzo** e a Crude Rune T1.
-* **Crude Rune (Tier 3):** Combina intenções radiantes pelo **Fragmento de Ametista** no entorno da T2.
-* **Crude Rune (Tier 4):** Resistência pura canalizada por material de comércio próspero como a **Esmeralda** + T3.
-* **Crude Rune (Tier 5):** O pináculo do plano terreno abissal, misturado a uma mítica **Estrela do Nether** + T4.
+- São criadas na Bancada de Trabalho comum.
+- Precisam ser cozidas numa **Alta Fornalha**.
+- O resultado é uma **Runa Vazia** do mesmo tier.
 
-### Purificação da Runa (Runa Vazia)
-Uma **Crude Rune** cheia de material impuro vai derreter qualquer essência canalizada, destruindo varinhas e até mesmo a mesa arcana. 
-A pedra impura precisa decantar nas Altas Fornalhas (`Blast Furnace`). O ato de colocar a Crude Rune no calor máximo resultará na retirada das impuridades mundanas:
-* Cozer uma `Crude Rune (Tier X)` na Altas Fornalha ➔ Produz a sua contraparte utilizável mágica, a **Empty Rune (Tier X)**.
+### 2. Runas Vazias
 
----
+As **Runas Vazias** são as pedras em branco usadas na Mesa de Forja Arcana.
 
-## 📖 Grimórios e Pergaminhos
+- Uma Runa Vazia pode ser inscrita com qualquer grimório de feitiço.
+- O tier da runa precisa ser **maior ou igual** ao tier do grimório.
+- Uma runa recém-inscrita começa com `nível * 10` cargas.
 
-O feitiço em si nada mais é do que o registro natural da energia Ancestral preservada em papel ancestral.
+### 3. Runas Aprimoradas
 
-### Buscando Conhecimento: Pergaminhos Puros
-O desespero dos antigos espalhou pequenas anotações caóticas pelo mundo, na forma de **Spell Scrolls** (Pergaminhos de Magia). 
+Antes da inscrição, uma Runa Vazia pode receber upgrade na Mesa de Forja Arcana.
 
-Esses pergaminhos retêm o gatilho principal de cast e os padrões necessários para conjurar luz de glowstone sobre a pedra rúnica na forja. Você poderá descobrir pedaços do conhecimento caçando no escuro por loot das `Bruxas`, pilhando templos antigos e baús em masmorras do mundo da Superfície ao Fim (End City), e alguns trocados valiosos de certos `Aldeões` esotéricos.
-* Exemplo Prático: Ao encontrar um **Fire Scroll** jogado, você conseguiu um vetor caótico sem estabilizador mágico de lançamento, sendo impraticável usá-lo só com as mãos no mundo.
+Materiais suportados:
 
-### Encardenação: Escrevendo para Sempre
-Para manter essa mágica reproduzível sempre para uso nas Runas na Mesa Arcana de forma estabilizada e persistente, os feitiços precisam ser registrados formalmente num livro encardenado com uma capa canalizadora.
-1. Primeiramente, construa páginas neutras místicas e una-as moldando a forma de um **Empty Grimoire** (Feito usando livros encadernados normais, ou material puro na crafting box).
-2. Na bancada norml de craftig, reuna o frágil **Spell Scroll (Tier X)** junto da segurança mágica protetiva do **Empty Grimoire**.
-3. O feitiço ficará consolidado. Agora você tem o **Spell Grimoire**, e o feitiço `Fire` atinge sua versão de grimório utilziável!
+- `Blaze Powder`
+- `Quartzo`
+- `Lágrima de Ghast`
 
-Você agora poderá seguir com a inscrição oficial da magia na runa vazia através da **Mesa Arcana** *(veja guia específico sobre a Mesa e o Sistema de Decay (esgotamento) nos Grimoires*).*
+Regras dos upgrades:
+
+- Apenas runas vazias e não-brutas podem ser aprimoradas.
+- Uma runa só pode manter **uma família de upgrade** por vez.
+- O nível do upgrade é limitado por `min(3, tier da runa)`.
+
+Os bônus de cast time atualmente ligados aos upgrades são:
+
+- Upgrades `blaze` reduzem o tempo de conjuração de **Fogo** em `10%`, `20%` ou `30%`
+- Upgrades `quartz` reduzem o tempo de conjuração de **Tempestade** em `10%`, `20%` ou `30%`
+- Upgrades `tear` reduzem o tempo de conjuração de **Reparação** em `10%`, `20%` ou `30%`
+
+## Progressão dos Grimórios
+
+### 1. Grimórios Vazios
+
+Os **Grimórios Vazios** existem do **Tier I ao Tier V**.
+
+- O tier é definido no crafting.
+- Esse mesmo tier é mantido quando o grimório vira um grimório de feitiço.
+
+### 2. Grimórios de Feitiço
+
+Para criar um grimório de feitiço, combine:
+
+- um **Grimório Vazio**
+- um **Pergaminho**
+
+Isso é feito na **Mesa de Forja Arcana**.
+
+Regras dos grimórios de feitiço:
+
+- O grimório resultante mantém o tier do grimório vazio usado.
+- Um grimório novo começa com `tier * 2` usos.
+- Cada inscrição de runa consome **1 uso**.
+
+### 3. Livros de Magia Esquecidos
+
+Quando um grimório de feitiço chega a `0` usos, o comportamento atual do código é este:
+
+- **Grimórios de Tier II+** viram um **Livro de Magia Esquecido** um tier abaixo
+- **Grimórios de Tier I** atualmente se desfazem em `8 Poeiras de Glowstone`
+
+Livros esquecidos podem ser processados na Mesa de Forja Arcana com Poeira de Glowstone:
+
+- Tier I custa `8 Poeiras de Glowstone`
+- Tier II+ custa `tier * 16 Poeiras de Glowstone`
+
+Nota sobre a implementação atual:
+
+- A recuperação devolve a **casca de um grimório vazio** do tier armazenado
+
+## Fluxo Recomendado
+
+1. Crie uma **Runa Bruta**
+2. Cozinhe-a até virar uma **Runa Vazia**
+3. Crie um **Grimório Vazio**
+4. Use a Mesa de Forja Arcana para transformar **Pergaminho + Grimório Vazio** em **Grimório de Feitiço**
+5. Use a mesa novamente para transformar **Grimório de Feitiço + Runa Vazia** em **Runa Inscrita**
+6. Vincule a runa inscrita a uma varinha
+
+## Veja Também
+
+- [Receitas de Criação (Crafting)](Crafting-Recipes-PT-BR)
+- [Mesa de Forja Arcana](Arcane-Smithing-Table-PT-BR)
+- [Varinhas e Conjuração](Wands-and-Casting-PT-BR)

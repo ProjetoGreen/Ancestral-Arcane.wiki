@@ -4,21 +4,34 @@ Este guia contém todas as receitas de criação (crafting) disponíveis no mod 
 
 ## 🔮 Blocos e Âncoras
 
-### Mesa Arcana (Arcane Smithing Table)
-O bloco essencial para inscrever e aprimorar Runas e Grimórios.
+### Fragmento de Todo Conhecimento (Fragment of All Knowledge)
+Um catalisador arcano condensado, pensado para representar o conhecimento extraído de um grimório vazio de tier alto.
+
+*Receita provisória da wiki para a próxima atualização do código.*
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/runes/rune.png" width="32"> | <img src="imgs/runes/rune.png" width="32"> | | | **Mesa Arcana** |
-| <img src="imgs/materials/animated_planks.gif" width="32"> | <img src="imgs/materials/animated_planks.gif" width="32"> | | | |
-| <img src="imgs/materials/animated_planks.gif" width="32"> | <img src="imgs/materials/animated_planks.gif" width="32"> | | | |
+| <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/lapis_lazuli.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | | <img src="imgs/materials/fragment_of_all_knowledge.png" width="32"> |
+| <img src="imgs/item/lapis_lazuli.png" width="32"> | <img src="imgs/grimoires/grimoire_4.png" width="32"> | <img src="imgs/item/lapis_lazuli.png" width="32"> | | **Fragment of All Knowledge** |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | | |
+
+### Mesa Arcana (Arcane Smithing Table)
+O bloco essencial para inscrever e aprimorar Runas e Grimórios.
+
+*Receita provisória da wiki para a próxima atualização do código.*
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/runes/rune.png" width="32"> | <img src="imgs/materials/fragment_of_all_knowledge.png" width="32"> | <img src="imgs/runes/rune.png" width="32"> | | **Mesa Arcana** |
+| <img src="imgs/materials/animated_planks.gif" width="32"> | <img src="imgs/materials/animated_planks.gif" width="32"> | <img src="imgs/materials/animated_planks.gif" width="32"> | | |
+| <img src="imgs/materials/animated_planks.gif" width="32"> | <img src="imgs/item/ender_pearl.png" width="32"> | <img src="imgs/materials/animated_planks.gif" width="32"> | | |
 
 ### Âncora do Lar (Home Anchor)
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | | <img src="imgs/runes/rune.png" width="32"> | | | **Âncora do Lar** |
-| <img src="imgs/runes/rune.png" width="32"> | <img src="imgs/materials/ender_pearl.png" width="32"> | <img src="imgs/runes/rune.png" width="32"> | | |
+| <img src="imgs/runes/rune.png" width="32"> | <img src="imgs/item/ender_pearl.png" width="32"> | <img src="imgs/runes/rune.png" width="32"> | | |
 | | <img src="imgs/runes/rune.png" width="32"> | | | |
 
 ---
@@ -30,9 +43,9 @@ As Runas Brutas devem ser cozidas (assadas) numa **Alta Fornalha (Blast Furnace)
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/clay.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/clay.png" width="32"> | | <img src="imgs/runes/rune_crude.png" width="32"> |
-| <img src="imgs/materials/glow_stone.png" width="32"> | | <img src="imgs/materials/glow_stone.png" width="32"> | | **Runa Bruta (Tier 1)** |
-| <img src="imgs/materials/clay.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/clay.png" width="32"> | | |
+| <img src="imgs/item/clay_ball.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/clay_ball.png" width="32"> | | <img src="imgs/runes/rune_crude.png" width="32"> |
+| <img src="imgs/item/glowstone_dust.png" width="32"> | | <img src="imgs/item/glowstone_dust.png" width="32"> | | **Runa Bruta (Tier 1)** |
+| <img src="imgs/item/clay_ball.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/clay_ball.png" width="32"> | | |
 
 <details>
 <summary><b>Clique para expandir todos os Upgrades de Runa Bruta (Tier 2-5)</b></summary>
@@ -41,30 +54,30 @@ As Runas Brutas devem ser cozidas (assadas) numa **Alta Fornalha (Blast Furnace)
 ### Runa Bruta (Tier 2)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | <img src="imgs/materials/quartz.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
-| <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T1)* | <img src="imgs/materials/quartz.png" width="32"> | | **Runa Bruta (Tier 2)** |
-| | <img src="imgs/materials/quartz.png" width="32"> | | | |
+| | <img src="imgs/item/quartz.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
+| <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T1)* | <img src="imgs/item/quartz.png" width="32"> | | **Runa Bruta (Tier 2)** |
+| | <img src="imgs/item/quartz.png" width="32"> | | | |
 
 ### Runa Bruta (Tier 3)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | <img src="imgs/materials/amethyst_shard.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
-| <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T2)* | <img src="imgs/materials/amethyst_shard.png" width="32"> | | **Runa Bruta (Tier 3)** |
-| | <img src="imgs/materials/amethyst_shard.png" width="32"> | | | |
+| | <img src="imgs/item/amethyst_shard.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T2)* | <img src="imgs/item/amethyst_shard.png" width="32"> | | **Runa Bruta (Tier 3)** |
+| | <img src="imgs/item/amethyst_shard.png" width="32"> | | | |
 
 ### Runa Bruta (Tier 4)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | <img src="imgs/materials/emerald.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
-| <img src="imgs/materials/emerald.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T3)* | <img src="imgs/materials/emerald.png" width="32"> | | **Runa Bruta (Tier 4)** |
-| | <img src="imgs/materials/emerald.png" width="32"> | | | |
+| | <img src="imgs/item/emerald.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
+| <img src="imgs/item/emerald.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T3)* | <img src="imgs/item/emerald.png" width="32"> | | **Runa Bruta (Tier 4)** |
+| | <img src="imgs/item/emerald.png" width="32"> | | | |
 
 ### Runa Bruta (Tier 5)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | <img src="imgs/materials/nether_star.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
-| <img src="imgs/materials/nether_star.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T4)* | <img src="imgs/materials/nether_star.png" width="32"> | | **Runa Bruta (Tier 5)** |
-| | <img src="imgs/materials/nether_star.png" width="32"> | | | |
+| | <img src="imgs/item/nether_star.png" width="32"> | | | <img src="imgs/runes/rune_crude.png" width="32"> |
+| <img src="imgs/item/nether_star.png" width="32"> | <img src="imgs/runes/rune_crude.png" width="32"><br>*(T4)* | <img src="imgs/item/nether_star.png" width="32"> | | **Runa Bruta (Tier 5)** |
+| | <img src="imgs/item/nether_star.png" width="32"> | | | |
 
 </details>
 
@@ -80,120 +93,120 @@ Os pergaminhos contém o vetor puro do feitiço sendo escritos na folha através
 ### Fire Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fire.png" width="32"> |
-| | <img src="imgs/materials/red_dye.png" width="32"> | | | **Fire Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fire.png" width="32"> |
+| | <img src="imgs/item/red_dye.png" width="32"> | | | **Fire Scroll** |
 | | | | | |
 
 ### Fire Friend Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fire_friend.png" width="32"> |
-| | <img src="imgs/materials/orange_dye.png" width="32"> | | | **Fire Friend Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fire_friend.png" width="32"> |
+| | <img src="imgs/item/orange_dye.png" width="32"> | | | **Fire Friend Scroll** |
 | | | | | |
 
 ### Storm Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_storm.png" width="32"> |
-| | <img src="imgs/materials/blue_dye.png" width="32"> | | | **Storm Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_storm.png" width="32"> |
+| | <img src="imgs/item/blue_dye.png" width="32"> | | | **Storm Scroll** |
 | | | | | |
 
 ### Frost Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_frost.png" width="32"> |
-| | <img src="imgs/materials/light_blue_dye.png" width="32"> | | | **Frost Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_frost.png" width="32"> |
+| | <img src="imgs/item/light_blue_dye.png" width="32"> | | | **Frost Scroll** |
 | | | | | |
 
 ### Frost Walker Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_frost_walker.png" width="32"> |
-| | <img src="imgs/materials/cyan_dye.png" width="32"> | | | **Frost Walker Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_frost_walker.png" width="32"> |
+| | <img src="imgs/item/cyan_dye.png" width="32"> | | | **Frost Walker Scroll** |
 | | | | | |
 
 ### Heal Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_heal.png" width="32"> |
-| | <img src="imgs/materials/pink_dye.png" width="32"> | | | **Heal Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_heal.png" width="32"> |
+| | <img src="imgs/item/pink_dye.png" width="32"> | | | **Heal Scroll** |
 | | | | | |
 
 ### Breaker Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_breaker.png" width="32"> |
-| | <img src="imgs/materials/gray_dye.png" width="32"> | | | **Breaker Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_breaker.png" width="32"> |
+| | <img src="imgs/item/gray_dye.png" width="32"> | | | **Breaker Scroll** |
 | | | | | |
 
 ### Breathe Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_breathe.png" width="32"> |
-| | <img src="imgs/materials/white_dye.png" width="32"> | | | **Breathe Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_breathe.png" width="32"> |
+| | <img src="imgs/item/white_dye.png" width="32"> | | | **Breathe Scroll** |
 | | | | | |
 
 ### Cleanse Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_cleanse.png" width="32"> |
-| | <img src="imgs/materials/lime_dye.png" width="32"> | | | **Cleanse Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_cleanse.png" width="32"> |
+| | <img src="imgs/item/lime_dye.png" width="32"> | | | **Cleanse Scroll** |
 | | | | | |
 
 ### Fertilize Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fertilize.png" width="32"> |
-| | <img src="imgs/materials/green_dye.png" width="32"> | | | **Fertilize Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_fertilize.png" width="32"> |
+| | <img src="imgs/item/green_dye.png" width="32"> | | | **Fertilize Scroll** |
 | | | | | |
 
 ### Light Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_light.png" width="32"> |
-| | <img src="imgs/materials/yellow_dye.png" width="32"> | | | **Light Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_light.png" width="32"> |
+| | <img src="imgs/item/yellow_dye.png" width="32"> | | | **Light Scroll** |
 | | | | | |
 
 ### Mend Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_mend.png" width="32"> |
-| | <img src="imgs/materials/magenta_dye.png" width="32"> | | | **Mend Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_mend.png" width="32"> |
+| | <img src="imgs/item/magenta_dye.png" width="32"> | | | **Mend Scroll** |
 | | | | | |
 
 ### Reach Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_reach.png" width="32"> |
-| | <img src="imgs/materials/purple_dye.png" width="32"> | | | **Reach Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_reach.png" width="32"> |
+| | <img src="imgs/item/purple_dye.png" width="32"> | | | **Reach Scroll** |
 | | | | | |
 
 ### Silence Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_silence.png" width="32"> |
-| | <img src="imgs/materials/black_dye.png" width="32"> | | | **Silence Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_silence.png" width="32"> |
+| | <img src="imgs/item/black_dye.png" width="32"> | | | **Silence Scroll** |
 | | | | | |
 
 ### Stabilize Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_stabilize.png" width="32"> |
-| | <img src="imgs/materials/brown_dye.png" width="32"> | | | **Stabilize Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_stabilize.png" width="32"> |
+| | <img src="imgs/item/brown_dye.png" width="32"> | | | **Stabilize Scroll** |
 | | | | | |
 
 ### Stonebind Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_stonebind.png" width="32"> |
-| | <img src="imgs/materials/light_gray_dye.png" width="32"> | | | **Stonebind Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_stonebind.png" width="32"> |
+| | <img src="imgs/item/light_gray_dye.png" width="32"> | | | **Stonebind Scroll** |
 | | | | | |
 
 ### Ward Scroll
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/paper.png" width="32"> | <img src="imgs/materials/ink_sac.png" width="32"> | <img src="imgs/materials/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_ward.png" width="32"> |
-| | <img src="imgs/materials/cyan_dye.png" width="32"> | | | **Ward Scroll** |
+| <img src="imgs/item/paper.png" width="32"> | <img src="imgs/item/ink_sac.png" width="32"> | <img src="imgs/item/feather.png" width="32"> | | <img src="imgs/scrolls/scroll_ward.png" width="32"> |
+| | <img src="imgs/item/cyan_dye.png" width="32"> | | | **Ward Scroll** |
 | | | | | |
 
 </details>
@@ -207,9 +220,9 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/leather.png" width="32"> | <img src="imgs/materials/leather.png" width="32"> | <img src="imgs/materials/leather.png" width="32"> | | <img src="imgs/grimoires/grimoire_1.png" width="32"> |
-| <img src="imgs/materials/leather.png" width="32"> | <img src="imgs/materials/book.png" width="32"> | <img src="imgs/materials/leather.png" width="32"> | | **Grimório (Tier 1)** |
-| <img src="imgs/materials/leather.png" width="32"> | <img src="imgs/materials/leather.png" width="32"> | <img src="imgs/materials/leather.png" width="32"> | | |
+| <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | | <img src="imgs/grimoires/grimoire_1.png" width="32"> |
+| <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/book.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | | **Grimório (Tier 1)** |
+| <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | | |
 
 <details>
 <summary><b>Clique para expandir todos os Upgrades de Grimório (Tier 2-5)</b></summary>
@@ -218,30 +231,30 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 ### Grimório (Tier 2)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | | <img src="imgs/grimoires/grimoire_2.png" width="32"> |
-| <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/grimoires/grimoire_1.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | | **Grimório (Tier 2)** |
-| <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | <img src="imgs/materials/glow_stone.png" width="32"> | | |
+| <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | | <img src="imgs/grimoires/grimoire_2.png" width="32"> |
+| <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/grimoires/grimoire_1.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | | **Grimório (Tier 2)** |
+| <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | <img src="imgs/item/glowstone_dust.png" width="32"> | | |
 
 ### Grimório (Tier 3)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/materials/quartz.png" width="32"> | | <img src="imgs/grimoires/grimoire_3.png" width="32"> |
-| <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/grimoires/grimoire_2.png" width="32"> | <img src="imgs/materials/quartz.png" width="32"> | | **Grimório (Tier 3)** |
-| <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/materials/quartz.png" width="32"> | <img src="imgs/materials/quartz.png" width="32"> | | |
+| <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/item/quartz.png" width="32"> | | <img src="imgs/grimoires/grimoire_3.png" width="32"> |
+| <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/grimoires/grimoire_2.png" width="32"> | <img src="imgs/item/quartz.png" width="32"> | | **Grimório (Tier 3)** |
+| <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/item/quartz.png" width="32"> | <img src="imgs/item/quartz.png" width="32"> | | |
 
 ### Grimório (Tier 4)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/materials/amethyst_shard.png" width="32"> | | <img src="imgs/grimoires/grimoire_4.png" width="32"> |
-| <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/grimoires/grimoire_3.png" width="32"> | <img src="imgs/materials/amethyst_shard.png" width="32"> | | **Grimório (Tier 4)** |
-| <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/materials/amethyst_shard.png" width="32"> | <img src="imgs/materials/amethyst_shard.png" width="32"> | | |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | | <img src="imgs/grimoires/grimoire_4.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/grimoires/grimoire_3.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | | **Grimório (Tier 4)** |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/amethyst_shard.png" width="32"> | | |
 
 ### Grimório (Tier 5)
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="imgs/materials/echo_shard.png" width="32"> | <img src="imgs/materials/echo_shard.png" width="32"> | <img src="imgs/materials/echo_shard.png" width="32"> | | <img src="imgs/grimoires/grimoire_5.png" width="32"> |
-| <img src="imgs/materials/echo_shard.png" width="32"> | <img src="imgs/grimoires/grimoire_4.png" width="32"> | <img src="imgs/materials/echo_shard.png" width="32"> | | **Grimório (Tier 5)** |
-| <img src="imgs/materials/echo_shard.png" width="32"> | <img src="imgs/materials/echo_shard.png" width="32"> | <img src="imgs/materials/echo_shard.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/echo_shard.png" width="32"> | | <img src="imgs/grimoires/grimoire_5.png" width="32"> |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/grimoires/grimoire_4.png" width="32"> | <img src="imgs/item/echo_shard.png" width="32"> | | **Grimório (Tier 5)** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/echo_shard.png" width="32"> | | |
 
 </details>
 
@@ -249,12 +262,96 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 
 ## 🪄 Varinhas (Wands)
 Fabricadas com haste central condutora, são o condutor focal por onde escoará o feitiço presente na Runa.
-*Exemplo: Varinha de Diamante*
+
+*Fluxo provisório da wiki para a próxima atualização do código: cada varinha base passa por duas etapas para não conflitar com receitas de lança.*
+
+### 1. Catalisadores
+
+*Todos os catalisadores usam o mesmo layout: `A X A / B A C / K L S`. `A` e o material-base do catalisador, e os outros slots sao ingredientes auxiliares que podem subir junto com o tier.*
+*Cada catalisador tambem exige uma **Runa Vazia** de acordo com o tier dele.*
+
+<details>
+<summary><b>Clique para expandir as 7 receitas de catalisador</b></summary>
+<br>
+
+### Catalisador de Flint
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
-| | | <img src="imgs/materials/diamond.png" width="32"> | | <img src="imgs/wands/diamond_wand.png" width="32"> |
-| | <img src="imgs/materials/stick.png" width="32"> | | | **Varinha de Diamante** |
-| <img src="imgs/materials/stick.png" width="32"> | | | | |
+| <img src="imgs/item/flint.png" width="32"> | | <img src="imgs/item/flint.png" width="32"> | | <img src="imgs/wands/catalysts/flint_catalyst.png" width="32"> |
+| <img src="imgs/item/book.png" width="32"> | <img src="imgs/item/flint.png" width="32"> | <img src="imgs/item/stick.png" width="32"> | | **Catalisador de Flint** |
+| <img src="imgs/item/stick.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier I)* | <img src="imgs/item/stick.png" width="32"> | | |
 
+### Catalisador de Cobre
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/copper_ingot.png" width="32"> | | <img src="imgs/item/copper_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/copper_catalyst.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/copper_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Cobre** |
+| <img src="imgs/item/stick.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier II)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+### Catalisador de Ferro
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/iron_catalyst.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/iron_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Ferro** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier III)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+### Catalisador de Ouro
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/gold_catalyst.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/gold_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Ouro** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier IV)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+### Catalisador de Diamante
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/wands/catalysts/diamond_catalyst.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/diamond.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Diamante** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+### Catalisador de Esmeralda
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/wands/catalysts/emerald_catalyst.png" width="32"> |
+| <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/emerald.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Esmeralda** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+### Catalisador de Netherite
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/netherite_catalyst.png" width="32"> |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/netherite_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Netherite** |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+
+</details>
+
+### 2. Varinha Base
+
+*O slot do catalisador alterna entre todos os tipos validos.*
+
+| | | | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| | | <img src="imgs/wands/catalysts/animated_catalysts.gif" width="32"> | | **Varinha Base** |
+| | <img src="imgs/item/stick.png" width="32"> | | | |
+| <img src="imgs/item/stick.png" width="32"> | | | | |
+
+### 3. Upgrade com Empunhadura de Couro
+
+*As versões com empunhadura de couro são feitas na Mesa Arcana, não na Bancada de Trabalho.*
+
+| Entrada 1 | Entrada 2 | Entrada 3 | ➡️ | Resultado |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="imgs/wands/diamond_wand.png" width="32"> | <img src="imgs/item/leather.png" width="32"> | <img src="imgs/item/string.png" width="32"> | | <img src="imgs/wands/diamond_wand_leather_grip.png" width="32"> |
+
+* **Padrão do catalisador:** `A X A / B A C / K L S`
+* **Runa Vazia exigida:** Flint `I`, Cobre `II`, Ferro `III`, Ouro `IV`, Diamante/Esmeralda/Netherite `V`
+* **Padrão da varinha:** `X X C / X S X / S X X`
+* **Upgrade de couro na Mesa Arcana:** `W L S`
 * **Materiais Alternativos:** Sílex (Flint), Barra de Cobre, Barra de Ferro, Barra de Ouro, Diamante, Esmeralda, Barra de Netherite.

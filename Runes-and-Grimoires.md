@@ -1,46 +1,101 @@
 # Runes & Grimoires
 
-Magic in Ancestral Arcane is bound to two physical mediums: **Runes** (the vessel) and **Grimoires** (the knowledge).
+Magic in Ancestral Arcane moves through two core item families:
 
----
+- **Runes**, which store the spell you will cast
+- **Grimoires**, which store the spell pattern used to inscribe a rune
 
-## 🪨 Runes
+## Rune Progression
 
-Runes are the core components placed inside your Wands. They dictate what spell you cast and how powerful it is.
+### 1. Crude Runes
 
-### Crude Runes
-Before you can hold magic, you must prepare the stone. **Crude Runes** are unrefined stones crafted with basic materials and specific gems.
+Crude Runes are the first stage of rune crafting. They exist from **Tier I to Tier V**.
 
-* **Crude Rune (Tier 1):** Amethyst/Basic materials.
-* **Crude Rune (Tier 2):** Quartz + Crude Rune T1
-* **Crude Rune (Tier 3):** Amethyst Shard + Crude Rune T2
-* **Crude Rune (Tier 4):** Emerald + Crude Rune T3
-* **Crude Rune (Tier 5):** Nether Star + Crude Rune T4
+- Craft them in a normal Crafting Table.
+- Smelt them in a **Blast Furnace**.
+- The output is an **Empty Rune** of the same tier.
 
-### Refined Runes
-A Crude Rune cannot hold magic. It must be purified in a **Blast Furnace**. Smelting a Crude Rune will yield an **Empty Rune** of the matching Tier.
+### 2. Empty Runes
 
-* Smelt `Crude Rune (Tier 3)` ➔ Yields `Empty Rune (Tier 3)`.
+Empty Runes are the blank stones used by the Arcane Smithing Table.
 
----
+- An Empty Rune can be inscribed with any spell grimoire.
+- The rune tier must be **greater than or equal to** the grimoire tier.
+- A newly inscribed rune starts with `level * 10` charges.
 
-## 📖 Grimoires & Scrolls
+### 3. Upgraded Runes
 
-Knowledge is scattered across the world in the form of **Scrolls**. 
+Before inscription, an Empty Rune can be upgraded in the Arcane Smithing Table.
 
-### Finding Scrolls
-Dungeons, Witches, End Cities, and Villagers hold fragments of the past. When you find a Spell Scroll (e.g., *Fire Scroll*), you possess the raw instructions for a spell.
+Supported upgrade materials:
 
-### Crafting a Grimoire
-A loose scroll is fragile. You must bind it into a sturdy book to use it repeatedly.
-1. Combine a Spell Scroll with an **Empty Grimoire** (crafted with leather/paper/magical dust) to create a **Spell Grimoire** (e.g., *Fire Grimoire*).
+- `Blaze Powder`
+- `Quartz`
+- `Ghast Tear`
 
-### Using the Grimoire
-To actually cast the spell, you must press the intention of the Grimoire into an Empty Rune using the **Arcane Smithing Table**.
-* Place an **Empty Rune** and a **Spell Grimoire** in the Arcane Smithing Table.
-* You will receive an **Inscribed Rune** containing the spell.
-* The Grimoire loses `1 Use`.
+Upgrade rules:
 
-### The Forgotten Magic Book
-When a Grimoire's uses reach `0`, the ancient ink fades. However, the book isn't destroyed. It degrades into a **Forgotten Magic Book** and drops by 1 Tier (a Tier 3 Grimoire becomes a Tier 2 Forgotten Book).
-* You can resurrect the knowledge by placing the Forgotten Magic Book in the Arcane Smithing Table alongside **Glowstone Dust** (Tier * 16 dust, or 8 for Tier 1) to turn it back into a fully charged Spell Grimoire.
+- Only empty, non-crude runes can be upgraded.
+- A rune can only keep **one upgrade family** at a time.
+- Upgrade level is capped at `min(3, rune tier)`.
+
+Matching upgrades currently reduce cast time:
+
+- `blaze` upgrades reduce **Fire** cast time by `10%`, `20%`, or `30%`
+- `quartz` upgrades reduce **Storm** cast time by `10%`, `20%`, or `30%`
+- `tear` upgrades reduce **Mend** cast time by `10%`, `20%`, or `30%`
+
+## Grimoire Progression
+
+### 1. Empty Grimoires
+
+Empty Grimoires exist from **Tier I to Tier V**.
+
+- Their tier is determined when crafted.
+- That same tier is kept when the grimoire becomes a spell grimoire.
+
+### 2. Spell Grimoires
+
+To create a spell grimoire, combine:
+
+- an **Empty Grimoire**
+- a **Scroll**
+
+This is done in the **Arcane Smithing Table**.
+
+Spell grimoire rules:
+
+- The resulting spell grimoire keeps the empty grimoire's tier.
+- A new spell grimoire starts with `tier * 2` uses.
+- Every rune inscription consumes **1 use**.
+
+### 3. Forgotten Magic Books
+
+When a spell grimoire runs out of uses, the current implementation behaves like this:
+
+- **Tier II+ grimoires** become a **Forgotten Magic Book** one tier lower
+- **Tier I grimoires** currently break down into `8 Glowstone Dust`
+
+Forgotten books can be processed in the Arcane Smithing Table with Glowstone Dust:
+
+- Tier I costs `8 Glowstone Dust`
+- Tier II+ costs `tier * 16 Glowstone Dust`
+
+Current implementation note:
+
+- The recovery output is an **empty grimoire shell** of the stored tier
+
+## Recommended Loop
+
+1. Craft a **Crude Rune**
+2. Smelt it into an **Empty Rune**
+3. Craft an **Empty Grimoire**
+4. Use the Arcane Smithing Table to turn **Scroll + Empty Grimoire** into a **Spell Grimoire**
+5. Use the Arcane Smithing Table again to turn **Spell Grimoire + Empty Rune** into an **Inscribed Rune**
+6. Bind the inscribed rune to a wand
+
+## See Also
+
+- [Crafting Recipes](Crafting-Recipes)
+- [The Arcane Smithing Table](Arcane-Smithing-Table)
+- [Wands & Casting](Wands-and-Casting)

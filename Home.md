@@ -1,32 +1,33 @@
-# Welcome to the Ancestral Arcane Wiki!
+# Welcome to the Ancestral Arcane Wiki
 
-**Ancestral Arcane** is a standalone, ritualistic medieval magic mod for Minecraft Java 1.21.x (NeoForge). It focuses on a natural progression from survival to arcane knowledge, avoiding overpowered machines in favor of intention, runes, and elemental casting.
+**Ancestral Arcane** is a NeoForge magic mod for Minecraft Java 1.21.x built around a grounded progression loop: craft runes, stabilize spells into grimoires, inscribe them onto runes, and cast them through wands.
 
----
+## Start Here
 
-## 📖 The Lost Tradition (Lore)
+If you are new to the mod, this is the recommended reading order:
 
-*Ages ago, before villagers built their libraries and monsters corrupted the nights, magic was not a mathematical tool, but a language. The Ancestors did not rely on complex machines; they mastered the pure **Intention** of the world, expressed through vital dyes, and channeled **Starlight**, which today crystallizes in the abyssal depths as Glowstone dust.*
+1. **[Crafting Recipes](Crafting-Recipes)** for the basic item recipes
+2. **[The Arcane Smithing Table](Arcane-Smithing-Table)** for the central workstation and table upgrades
+3. **[Runes & Grimoires](Runes-and-Grimoires)** for the inscription and recovery loop
+4. **[Wands & Casting](Wands-and-Casting)** for wand binding and rune wear
+5. **[List of Spells](List-of-Spells)** for the current spell behavior
 
-*For a long time, the wisdom of how to whisper desires into inert minerals was forgotten. All that remains is fragmented across torn grimoire pages—spoils often guarded closely by obsessed creatures or confined in isolated chests of End Cities.*
+## Core Gameplay Loop
 
-*As a survivor of this new era, your mission is not to invent magic, but to rediscover it. By shaping glowing dust, carving crude stones with intention, and crafting rustic tools based on echoes of the past, you rekindle the spark of the **Ancestral Arcane**.*
+1. Craft **Crude Runes**, **Scrolls**, **Empty Grimoires**, and **Wands**
+2. Smelt crude runes into **Empty Runes**
+3. Use the **Arcane Smithing Table** to turn `Scroll + Empty Grimoire` into a **Spell Grimoire**
+4. Use the table again to turn `Spell Grimoire + Empty Rune` into an **Inscribed Rune**
+5. Bind the rune to a wand and begin casting
 
----
+## Systems Snapshot
 
-## 🗺️ What to Explore First?
+- **17 scroll-based spells** are currently exposed through the normal item flow
+- **5 rune tiers** and **5 empty grimoire tiers** drive progression
+- **7 wand materials** exist, plus **Leather Grip** variants
+- The **Arcane Smithing Table** has its own upgrade path from **level 1 to 5**
+- The mod also includes the **Home Anchor** block for return-point utility
 
-If you are just starting out, follow these guides to begin your journey:
+## Scope of This Wiki
 
-1. **[Getting Started (The Arcane Smithing Table)](Arcane-Smithing-Table)**: Learn how to build the core station of the mod.
-2. **[Runes & Grimoires](Runes-and-Grimoires)**: Discover how to craft Crude Runes, upgrade them, and bind them with ancient spells.
-3. **[Wands & Casting](Wands-and-Casting)**: Learn how to focus your magic and cast spells using different materials.
-4. **[List of Spells](List-of-Spells)**: A complete reference of all the spells available in the mod and their effects.
-
-## 🛠 Features Overview
-
-* **Deterministic Spells**: Over 15 useful world-interacting spells ranging from elemental attacks (Fire, Storm) to utility (Heartstone, Fertilize).
-* **Arcane Smithing Table**: A custom 5-tier progression block to recharge, inscribe, and upgrade your runes.
-* **Custom HUD**: A dynamic casting bar that appears when using an Arcane Wand, smoothly displaying spell progress and cooldowns.
-* **Vanilla-Rooted Magic**: Uses base dyes for intention, Glowstone as central arcane energy, and integrates rewarding exploration (Witch drops, End City loot, Villager trades).
-* **Standalone**: All models, base textures, and language files are built-in without needing extra Resource Packs.
+This wiki is being updated to match the current repository state. When a page mentions "current implementation", that means the behavior has been checked against the code in this repo.
