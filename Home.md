@@ -49,6 +49,17 @@ If you are new to the mod, this is the recommended reading order:
 4. Use the table again to turn `Spell Grimoire + Empty Rune` into an **Inscribed Rune**
 5. Bind the rune to a wand and begin casting
 
+## Practical Progression
+
+Reading the progression through the game's actual pace:
+
+- **Pre-Nether:** the player can already open the system with **Tier I Crude Runes**
+- **Nether:** progression climbs through materials like `glowstone`, `quartz`, and `blaze_rod`
+- **End:** higher catalysts and grimoires begin to require End materials
+- **Lost knowledge:** **Tier V Grimoire** also depends on a secret ritual written-book recipe
+
+That means magic starts early, but refined control and stronger tools stay reserved for later phases of the journey.
+
 ## System Structure
 
 - **Scrolls** are the raw written form of a ritual
@@ -64,6 +75,9 @@ If you are new to the mod, this is the recommended reading order:
 - **7 wand materials** exist, plus **Leather Grip** variants
 - The **Arcane Smithing Table** has its own upgrade path from **level 1 to 5**
 - The mod also includes the **Home Anchor** block for return-point utility
+- **Tier I runes** are designed to exist already in the **pre-Nether**
+- **Tier V catalysts** are gated behind **End** materials
+- **Tier V Grimoire** follows the idea of **lost knowledge**, using a secret ritual recipe
 - Part of what the wiki describes already exists in code, while part of it represents the intended design direction for future iterations
 
 ✓ Some parts of this progression are not in the mod in their final form yet, but I plan to add them soon.

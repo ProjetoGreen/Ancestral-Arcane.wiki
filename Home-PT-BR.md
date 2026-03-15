@@ -49,6 +49,17 @@ Se você estiver começando agora, esta é a ordem mais útil de leitura:
 4. Use a mesa novamente para transformar `Grimório de Feitiço + Runa Vazia` em **Runa Inscrita**
 5. Vincule a runa a uma varinha e comece a conjurar
 
+## Progressão Prática
+
+Lendo a progressão pelo ritmo do jogo:
+
+- **Pré-Nether:** o jogador já consegue abrir o sistema com **Runa Bruta Tier I**
+- **Nether:** a progressão sobe com materiais como `glowstone`, `quartz` e `blaze_rod`
+- **End:** os catalisadores e grimórios mais altos passam a pedir materiais do End
+- **Conhecimento perdido:** o **Grimório Tier V** também exige uma receita secreta baseada em livro escrito ritual
+
+Isso significa que a magia começa cedo, mas o controle mais refinado e as ferramentas mais fortes ficam guardados para fases mais avançadas da jornada.
+
 ## Estrutura do Sistema
 
 - **Pergaminhos** representam o conhecimento bruto de um ritual
@@ -64,6 +75,9 @@ Se você estiver começando agora, esta é a ordem mais útil de leitura:
 - Existem **7 materiais de varinha**, além das variantes com **Empunhadura de Couro**
 - A **Mesa de Forja Arcana** possui progressão própria do **nível 1 ao 5**
 - O mod também inclui o bloco **Âncora de Retorno** para utilidade de retorno
+- **Runas Tier I** foram pensadas para existir já no **pré-Nether**
+- **Catalisadores Tier V** ficam travados por materiais do **End**
+- O **Grimório Tier V** segue a ideia de **conhecimento perdido**, com receita ritual secreta
 - Parte da progressão descrita na wiki já existe no código, e parte representa a direção de design pretendida para as próximas iterações
 
 ✓ Algumas partes desta progressao ainda nao estao no mod do jeito final, mas vou adicionar em breve.

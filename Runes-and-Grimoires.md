@@ -5,6 +5,12 @@ Magic in Ancestral Arcane moves through two core item families:
 - **Runes**, which store the spell you will cast
 - **Grimoires**, which store the spell pattern used to inscribe a rune
 
+## How to Read This Page
+
+- Anything described without a special note is part of the base flow the wiki wants the player to learn.
+- Whenever a rule is still a balancing target or not fully locked in code yet, it is marked with `✓`.
+- **Current behavior** notes are kept separate at the end of the relevant sections.
+
 ## Rune Progression
 
 ### 1. Crude Runes
@@ -22,6 +28,30 @@ Empty Runes are the blank stones used by the Arcane Smithing Table.
 - An Empty Rune can be inscribed with any spell grimoire.
 - The rune tier must be **greater than or equal to** the grimoire tier.
 - A newly inscribed rune starts with `level * 10` charges.
+
+### 2.1 Rune Reuse and Decay
+
+Runes are reusable, but not permanent.
+
+- Each inscribed rune has a limited number of uses before it decays by one tier.
+- Planned baseline durability is tied to rune tier.
+
+| Rune Tier | Planned uses before decay |
+|:---:|:---:|
+| I | `3` |
+| II | `6` |
+| III | `9` |
+| IV | `12` |
+| V | `15` |
+
+Wear per cast is determined by the difference between **rune tier** and **wand tier**:
+
+- If the wand tier is **2 or more tiers above** the rune, the cast only adds `0.5` wear.
+- If the wand tier is the **same tier**, or only `1` tier above, the cast adds `1` wear.
+- If the wand tier is **below** the rune tier, the cast adds `2` wear.
+
+This is the intended balancing target for the next implementation pass.
+✓ This final durability rule is not in the mod in its final form yet, but I plan to add it soon.
 
 ### 3. Upgraded Runes
 
@@ -45,6 +75,10 @@ Matching upgrades currently reduce cast time:
 - `quartz` upgrades reduce **Storm** cast time by `10%`, `20%`, or `30%`
 - `tear` upgrades reduce **Mend** cast time by `10%`, `20%`, or `30%`
 
+Current-behavior note:
+
+- the wiki already treats these upgrade families as the stable intended direction, but fine balance may still move
+
 ## Grimoire Progression
 
 ### 1. Empty Grimoires
@@ -66,8 +100,24 @@ This is done in the **Arcane Smithing Table**.
 Spell grimoire rules:
 
 - The resulting spell grimoire keeps the empty grimoire's tier.
-- A new spell grimoire starts with `tier * 2` uses.
+- Planned use target:
+  - Tier I = `3`
+  - Tier II = `6`
+  - Tier III = `9`
+  - Tier IV = `12`
+  - Tier V = `15`
 - Every rune inscription consumes **1 use**.
+- Simple elemental spells start at `Tier I`.
+- Complex spells start at `Tier II`.
+- Composite spells, summons, and return spells start at `Tier III`.
+- If the spell is below its minimum tier, inscription should fail.
+
+Balance reading:
+
+- more expensive grimoires need to return more inscriptions
+- the higher cost of Tiers IV and V makes more sense with a larger use reserve
+
+✓ This final use-count and minimum-tier rule by spell category is not in the mod in its final form yet, but I plan to add it soon.
 
 ### 3. Forgotten Magic Books
 
@@ -93,6 +143,11 @@ Current implementation note:
 4. Use the Arcane Smithing Table to turn **Scroll + Empty Grimoire** into a **Spell Grimoire**
 5. Use the Arcane Smithing Table again to turn **Spell Grimoire + Empty Rune** into an **Inscribed Rune**
 6. Bind the inscribed rune to a wand
+
+## State Summary
+
+- **Already in the current flow:** crude runes, empty runes, empty grimoires, basic inscription, and forgotten-grimoire recovery
+- **Still design-facing:** final wear by tier, final grimoire use counts, and spell minimum-tier locking
 
 ## See Also
 
