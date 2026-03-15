@@ -1,6 +1,7 @@
 # Wands & Casting
 
 This page describes the planned wand identity and balancing direction for the wiki. The crafting side is documented separately in [Crafting Recipes](Crafting-Recipes).
+✓ Part of this behavior is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Wand Tiers
 
@@ -92,6 +93,7 @@ Suggested effect:
 
 - `-10%` cast time
 - `+1` reuse
+✓ This final bonus is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Cast Charge Visuals
 
@@ -121,6 +123,7 @@ Planned behavior:
 - this prevents infinite safe pre-charge before the cast
 
 In practice, this means the player reads `D` as both "fully charged" and "release soon".
+✓ This limit is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Simple Reading
 
@@ -137,6 +140,7 @@ In practice, this means the player reads `D` as both "fully charged" and "releas
 ## Current Code Note
 
 The current codebase does not yet enforce all of the tier behavior above. This page is the intended balancing target for the next implementation pass.
+✓ The remaining parts of this direction are not in the mod in their final form yet, but I plan to add them soon.
 
 ## See Also
 

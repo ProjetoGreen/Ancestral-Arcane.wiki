@@ -13,7 +13,7 @@ Nota importante:
 - **Fogo Aliado:** Concede **Resistência ao Fogo** ao conjurador por `nível * 30 segundos`.
 - **Tempestade:** Alveja uma entidade em até `12 blocos` para causar dano mágico igual a `nível * 2 * powerMultiplier`. A partir do nível `3`, também invoca um raio se o alvo estiver exposto ao céu. No nível `3`, esse raio é apenas visual; do nível `4` em diante, ele atinge de verdade.
 - **Gelo:** Alveja uma entidade em até `12 blocos`, causa dano de congelamento, adiciona `nível * 60` ticks de congelamento e aplica **Lentidão** por `nível * 3 segundos` com amplificador `nível - 1`.
-- **Caminhante da Geada:** Atualmente é um placeholder. A conjuração retorna sucesso, mas ainda não aplica efeito no mundo.
+- **Caminhante da Geada:** Atualmente é um placeholder. A conjuração retorna sucesso, mas ainda não aplica efeito no mundo. ✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 - **Cura:** Recupera `nível * 2 * powerMultiplier` de vida do conjurador.
 - **Reparação:** Repara a primeira peça de armadura danificada encontrada no conjurador em `nível * 100 * powerMultiplier` de durabilidade.
 - **Estabilização:** Concede **Resistência** ao conjurador por `nível * 10 segundos`.

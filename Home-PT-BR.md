@@ -2,6 +2,35 @@
 
 **Ancestral Arcane** é um mod de magia para Minecraft Java 1.21.x em NeoForge, baseado numa progressão mais contida: criar runas, estabilizar feitiços em grimórios, inscrever esses feitiços nas runas e conjurá-los por meio de varinhas.
 
+## Filosofia do Mod
+
+A magia de **Ancestral Arcane** foi pensada para parecer:
+
+- antiga
+- ritualística
+- natural
+- limitada
+
+Ela não funciona como tecnologia avançada nem como fantasia sem freios. A ideia central é a de uma **proto-ciência arcana**: um conhecimento antigo que organiza forças já existentes no mundo, em vez de inventar poderes totalmente desconectados do Minecraft base.
+
+Na prática, isso significa que a magia conversa com elementos já familiares do jogo, como:
+
+- encantamentos
+- efeitos de poção
+- clima
+- fogo
+- luz
+- cura
+- fenômenos naturais
+
+## Progressão Macro
+
+A jornada do sistema segue esta lógica:
+
+`Sobrevivência -> Conhecimento -> Magia -> Engenharia`
+
+O jogador não começa dominando poder bruto. Primeiro ele encontra materiais, depois aprende os rituais, estabiliza esse conhecimento em grimórios, prende esse padrão em runas e só então consegue canalizar tudo por varinhas.
+
 ## Por Onde Começar
 
 Se você estiver começando agora, esta é a ordem mais útil de leitura:
@@ -20,6 +49,14 @@ Se você estiver começando agora, esta é a ordem mais útil de leitura:
 4. Use a mesa novamente para transformar `Grimório de Feitiço + Runa Vazia` em **Runa Inscrita**
 5. Vincule a runa a uma varinha e comece a conjurar
 
+## Estrutura do Sistema
+
+- **Pergaminhos** representam o conhecimento bruto de um ritual
+- **Grimórios** estabilizam e refinam esse conhecimento
+- **Runas** guardam a magia pronta para uso
+- **Varinhas** apenas canalizam a runa; elas não possuem magia própria
+- A **Mesa de Forja Arcana** conecta todas essas etapas
+
 ## Resumo dos Sistemas
 
 - **17 feitiços ligados a pergaminhos** já estão expostos no fluxo normal de itens
@@ -27,6 +64,9 @@ Se você estiver começando agora, esta é a ordem mais útil de leitura:
 - Existem **7 materiais de varinha**, além das variantes com **Empunhadura de Couro**
 - A **Mesa de Forja Arcana** possui progressão própria do **nível 1 ao 5**
 - O mod também inclui o bloco **Âncora de Retorno** para utilidade de retorno
+- Parte da progressão descrita na wiki já existe no código, e parte representa a direção de design pretendida para as próximas iterações
+
+✓ Algumas partes desta progressao ainda nao estao no mod do jeito final, mas vou adicionar em breve.
 
 ## Escopo Desta Wiki
 

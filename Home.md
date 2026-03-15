@@ -2,6 +2,35 @@
 
 **Ancestral Arcane** is a NeoForge magic mod for Minecraft Java 1.21.x built around a grounded progression loop: craft runes, stabilize spells into grimoires, inscribe them onto runes, and cast them through wands.
 
+## Mod Philosophy
+
+The magic in **Ancestral Arcane** is meant to feel:
+
+- ancient
+- ritualistic
+- natural
+- limited
+
+It is not framed as advanced technology or unrestricted high fantasy. The core idea is closer to **arcane proto-science**: old knowledge that organizes forces already present in the world instead of inventing powers disconnected from vanilla Minecraft.
+
+In practice, that means the system leans on familiar world logic such as:
+
+- enchantments
+- potion-like effects
+- weather
+- fire
+- light
+- healing
+- natural phenomena
+
+## Macro Progression
+
+The intended journey follows this logic:
+
+`Survival -> Knowledge -> Magic -> Engineering`
+
+The player does not begin with raw power. First comes material survival, then ritual knowledge, then magical control through grimoires and runes, and only after that reliable channeling through wands.
+
 ## Start Here
 
 If you are new to the mod, this is the recommended reading order:
@@ -20,6 +49,14 @@ If you are new to the mod, this is the recommended reading order:
 4. Use the table again to turn `Spell Grimoire + Empty Rune` into an **Inscribed Rune**
 5. Bind the rune to a wand and begin casting
 
+## System Structure
+
+- **Scrolls** are the raw written form of a ritual
+- **Grimoires** stabilize and refine that knowledge
+- **Runes** hold prepared magic for repeated use
+- **Wands** only channel the rune; they do not contain magic by themselves
+- The **Arcane Smithing Table** connects all of those stages
+
 ## Systems Snapshot
 
 - **17 scroll-based spells** are currently exposed through the normal item flow
@@ -27,6 +64,9 @@ If you are new to the mod, this is the recommended reading order:
 - **7 wand materials** exist, plus **Leather Grip** variants
 - The **Arcane Smithing Table** has its own upgrade path from **level 1 to 5**
 - The mod also includes the **Home Anchor** block for return-point utility
+- Part of what the wiki describes already exists in code, while part of it represents the intended design direction for future iterations
+
+✓ Some parts of this progression are not in the mod in their final form yet, but I plan to add them soon.
 
 ## Scope of This Wiki
 

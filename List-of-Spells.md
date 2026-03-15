@@ -13,7 +13,7 @@ Important note:
 - **Fire Friend:** Grants the caster **Fire Resistance** for `level * 30 seconds`.
 - **Storm:** Targets an entity up to `12 blocks` away for `level * 2 * powerMultiplier` magic damage. At level `3+`, it also summons lightning if the target can see the sky. At level `3`, that lightning is visual-only; from level `4` onward, it is a real strike.
 - **Frost:** Targets an entity up to `12 blocks` away for freeze damage, adds `level * 60` frozen ticks, and applies **Slowness** for `level * 3 seconds` with amplifier `level - 1`.
-- **Frost Walker:** Currently a placeholder. The cast succeeds, but no world effect is applied yet.
+- **Frost Walker:** Currently a placeholder. The cast succeeds, but no world effect is applied yet. ✓ This is not in the mod in its final form yet, but I plan to add it soon.
 - **Heal:** Restores the caster for `level * 2 * powerMultiplier` health.
 - **Mend:** Repairs the first damaged armor piece found on the caster by `level * 100 * powerMultiplier` durability.
 - **Stabilize:** Grants the caster **Damage Resistance** for `level * 10 seconds`.

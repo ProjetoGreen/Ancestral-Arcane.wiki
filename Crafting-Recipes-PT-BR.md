@@ -8,6 +8,7 @@ Este guia contém todas as receitas de criação (crafting) disponíveis no mod 
 Um catalisador arcano condensado, pensado para representar o conhecimento extraído de um grimório vazio de tier alto.
 
 *Receita provisória da wiki para a próxima atualização do código.*
+✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
@@ -19,6 +20,7 @@ Um catalisador arcano condensado, pensado para representar o conhecimento extra�
 O bloco essencial para inscrever e aprimorar Runas e Grimórios.
 
 *Receita provisória da wiki para a próxima atualização do código.*
+✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 | | | | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
@@ -264,6 +266,7 @@ Essenciais para unificar os Pergaminhos numa estrutura estável, o Grimório atu
 Fabricadas com haste central condutora, são o condutor focal por onde escoará o feitiço presente na Runa.
 
 *Fluxo provisório da wiki para a próxima atualização do código: cada varinha base passa por duas etapas para não conflitar com receitas de lança.*
+✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ### 1. Catalisadores
 
@@ -296,7 +299,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/iron_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/iron_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Ferro** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier III)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier III)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Catalisador de Ouro
 
@@ -304,7 +307,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/gold_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/gold_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Ouro** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier IV)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier IV)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Catalisador de Diamante
 
@@ -312,7 +315,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/wands/catalysts/diamond_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/diamond.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Diamante** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Catalisador de Esmeralda
 
@@ -320,7 +323,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/wands/catalysts/emerald_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/emerald.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Esmeralda** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Catalisador de Netherite
 
@@ -328,7 +331,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/netherite_catalyst.png" width="32"> |
 | <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/netherite_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Catalisador de Netherite** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 </details>
 
@@ -345,6 +348,7 @@ Fabricadas com haste central condutora, são o condutor focal por onde escoará 
 ### 3. Upgrade com Empunhadura de Couro
 
 *As versões com empunhadura de couro são feitas na Mesa Arcana, não na Bancada de Trabalho.*
+✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 | Entrada 1 | Entrada 2 | Entrada 3 | ➡️ | Resultado |
 |:---:|:---:|:---:|:---:|:---:|

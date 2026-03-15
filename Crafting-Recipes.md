@@ -8,6 +8,7 @@ This guide contains all the crafting recipes available in the Ancestral Arcane m
 A condensed magical catalyst meant to represent distilled knowledge from a high-tier empty grimoire.
 
 *Planned wiki recipe for the next code update.*
+✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
@@ -19,6 +20,7 @@ A condensed magical catalyst meant to represent distilled knowledge from a high-
 The core block to inscribe magic and upgrade runes.
 
 *Planned wiki recipe for the next code update.*
+✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|
@@ -265,6 +267,7 @@ Grimoires store your scrolls in a stable format to be used in the Arcane Smithin
 Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 
 *Planned wiki flow for the next code update: each wand is crafted in two steps to avoid overlap with spear recipes.*
+✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 ### 1. Catalysts
 
@@ -297,7 +300,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/item/iron_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/iron_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/iron_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Iron Catalyst** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier III)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier III)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Gold Catalyst
 
@@ -305,7 +308,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/item/gold_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/gold_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/gold_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Gold Catalyst** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier IV)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier IV)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Diamond Catalyst
 
@@ -313,7 +316,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/item/diamond.png" width="32"> | | <img src="imgs/wands/catalysts/diamond_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/diamond.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Diamond Catalyst** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Emerald Catalyst
 
@@ -321,7 +324,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/item/emerald.png" width="32"> | | <img src="imgs/wands/catalysts/emerald_catalyst.png" width="32"> |
 | <img src="imgs/item/amethyst_shard.png" width="32"> | <img src="imgs/item/emerald.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Emerald Catalyst** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 ### Netherite Catalyst
 
@@ -329,7 +332,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/item/netherite_ingot.png" width="32"> | | <img src="imgs/wands/catalysts/netherite_catalyst.png" width="32"> |
 | <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/item/netherite_ingot.png" width="32"> | <img src="imgs/item/book.png" width="32"> | | **Netherite Catalyst** |
-| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/stick.png" width="32"> | | |
+| <img src="imgs/item/echo_shard.png" width="32"> | <img src="imgs/runes/rune.png" width="32"><br>*(Tier V)* | <img src="imgs/item/blaze_rod.png" width="32"> | | |
 
 </details>
 
@@ -346,6 +349,7 @@ Wands are the conduits used to hold an Inscribed Rune and cast its spell.
 ### 3. Leather Grip Upgrade
 
 *Leather grip wands are upgraded in the Arcane Smithing Table, not in the Crafting Table.*
+✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 | Input 1 | Input 2 | Input 3 | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|

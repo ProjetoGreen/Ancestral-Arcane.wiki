@@ -1,6 +1,7 @@
 # Varinhas e Conjuracao
 
 Esta pagina descreve a direcao planejada de identidade e balanceamento das varinhas na wiki. A parte de crafting fica separada em [Receitas de Criacao (Crafting)](Crafting-Recipes-PT-BR).
+✓ Parte deste comportamento ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ## Wand Tiers
 
@@ -92,6 +93,7 @@ Efeito sugerido:
 
 - `-10%` cast time
 - `+1` reuse
+✓ Este bonus final ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ## Visuais de Carga do Cast
 
@@ -121,6 +123,7 @@ Comportamento planejado:
 - isso evita pre-charge infinito sem risco antes do lancamento
 
 Na pratica, o estado `D` passa a significar tanto "carga maxima" quanto "solte logo".
+✓ Este limite ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ## Leitura Simples
 
@@ -137,6 +140,7 @@ Na pratica, o estado `D` passa a significar tanto "carga maxima" quanto "solte l
 ## Nota Sobre o Codigo Atual
 
 O codigo atual ainda nao aplica todo o comportamento acima. Esta pagina registra a direcao de balanceamento pretendida para a proxima fase de implementacao.
+✓ O restante dessa direcao ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ## Veja Tambem
 
