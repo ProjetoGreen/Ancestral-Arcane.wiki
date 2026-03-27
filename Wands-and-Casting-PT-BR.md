@@ -1,13 +1,8 @@
-# Varinhas e Conjuracao
-
-Esta pagina descreve a direcao planejada de identidade e balanceamento das varinhas na wiki. A parte de crafting fica separada em [Receitas de Criacao (Crafting)](Crafting-Recipes-PT-BR).
-✓ Parte deste comportamento ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+# Varinhas e Conjuração
 
 ## Como Ler Esta Página
 
-- Esta página mistura regras já reconhecíveis no mod com a direção de design final das varinhas.
-- Sempre que uma parte ainda depender de implementação futura, isso será marcado com `✓`.
-- Quando a wiki falar de variantes modulares ou troca rápida, leia isso como alvo de design, não como comportamento final já fechado no código.
+Esta página descreve as regras e a direção de design final das varinhas no Ancestral Arcane.
 
 ## Wand Tiers
 
@@ -17,19 +12,19 @@ O material define:
 
 - eficiencia da canalizacao
 - afinidade magica
-- tolerancia a impureza (`reuse`)
+- tolerancia a impureza
 - estabilidade do cast
 
 ## Tabela de Tiers
 
-| Tier | Wand | Canalizacao | Reuse | Afinidade |
+| Tier | Varinha | Canalizacao | Reuso | Afinidade |
 |:---:|:---|:---:|:---:|:---|
 | I | `flint_wand` | `70%` | `5` | fogo |
 | II | `copper_wand` | `80%` | `4` | eletricidade |
 | III | `iron_wand` | `85%` | `3` | neutro |
 | IV | `golden_wand` | `95%` | `3` | neutro |
-| V | `diamond_wand` | `100%` | `1` | block breaker |
-| V | `emerald_wand` | `100%` | `1` | heal |
+| V | `diamond_wand` | `100%` | `1` | quebra de blocos |
+| V | `emerald_wand` | `100%` | `1` | cura |
 | V | `netherite_wand` | `100%` | `1` | eletricidade |
 
 Diamante, Esmeralda e Netherite formam os tres caminhos de varinha de alto nivel: mesma canalizacao maxima, especialidades diferentes.
@@ -52,11 +47,11 @@ netherite (100%)
 -> dano real = 10
 ```
 
-### Reuse
+### Reuso
 
-Reuse representa quanto dirty a runa aguenta antes de perder nivel.
+Reuso representa quanta impureza a runa aguenta antes de perder nivel.
 
-| Material | Limite de dirty |
+| Material | Limite de impureza |
 |:---|:---:|
 | flint | `5` |
 | copper | `4` |
@@ -66,39 +61,48 @@ Reuse representa quanto dirty a runa aguenta antes de perder nivel.
 | emerald | `1` |
 | netherite | `1` |
 
-O desgaste da runa tambem muda conforme a diferenca entre o tier da runa e o tier da wand:
+O desgaste da runa tambem muda conforme a diferenca entre o tier da runa e o tier da varinha:
 
-- wand `2+` tiers acima da runa: `0.5` de desgaste por cast
-- wand no mesmo tier, ou `+1`: `1` de desgaste por cast
-- wand abaixo do tier da runa: `2` de desgaste por cast
-
-Alvo planejado de durabilidade:
-
-- Runa Tier I: `3` usos
-- Runa Tier II: `6` usos
-- Runa Tier III: `9` usos
-- Runa Tier IV: `12` usos
-- Runa Tier V: `15` usos
-
-✓ Esta formula final de desgaste ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- varinha `2+` tiers acima da runa: `0.5` de desgaste por conjuracao
+- varinha no mesmo tier, ou `+1`: `1` de desgaste por conjuracao
+- varinha abaixo do tier da runa: `2` de desgaste por conjuracao
 
 ### Afinidade
 
-Algumas varinhas sao pensadas para funcionar melhor com certas familias de spell.
+Algumas varinhas sao pensadas para funcionar melhor com certas familias de feitico.
 
-| Wand | Bonus |
+| Varinha | Bonus |
 |:---|:---|
-| flint | fire spells |
-| copper | storm spells |
-| diamond | breaker |
-| emerald | heal |
-| netherite | storm |
+| flint | magias de fogo |
+| copper | magias de tempestade |
+| diamond | quebra de blocos |
+| emerald | cura |
+| netherite | tempestade |
 
 Isso pode reduzir:
 
 - custo
-- cast time
-- dirty gain
+- tempo de conjuracao
+- ganho de impureza
+
+## Durabilidade das Varinhas
+
+Cada varinha tambem possui uma durabilidade propria, separada da runa equipada.
+
+Essa durabilidade representa o desgaste fisico do canalizador durante as conjuracoes.
+
+| Varinha | Tier | Durabilidade base | Durabilidade com couro |
+|:---|:---:|:---:|:---:|
+| `flint_wand` | I | `64` | `128` |
+| `copper_wand` | II | `128` | `256` |
+| `iron_wand` | III | `250` | `500` |
+| `golden_wand` | IV | `96` | `192` |
+| `diamond_wand` | V | `1561` | `3122` |
+| `emerald_wand` | V | `384` | `768` |
+| `netherite_wand` | V | `2031` | `4062` |
+
+- `Heartstone` causa apenas `1` de desgaste na varinha, mesmo sendo uma magia especial
+- `Invocar Lobos` aplica o desgaste normal da varinha uma vez por cast
 
 ## Upgrade com Empunhadura de Couro
 
@@ -110,18 +114,19 @@ Isso representa:
 
 - melhor ergonomia
 - cast mais estavel
+- maior durabilidade fisica da varinha
 
 Efeito sugerido:
 
-- `-10%` cast time
-- `+1` reuse
-✓ Este bonus final ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- `-10%` tempo de conjuracao
+- `+1` reuso
+- `2x` durabilidade da varinha
 
-## Variantes de Wand
+## Variantes de Varinha
 
-As wands agora seguem uma linha de variantes mais clara.
+As varinhas agora seguem uma linha de variantes mais clara.
 
-### 1. Wand normal
+### 1. Varinha normal
 
 - possui uma runa ativa
 - segue o comportamento mais simples do sistema
@@ -129,7 +134,7 @@ As wands agora seguem uma linha de variantes mais clara.
 
 Essa e a variante base para quem quer apenas canalizar um feitiço.
 
-### 2. Leather Wand
+### 2. Varinha com Empunhadura de Couro
 
 - e a primeira variante modular
 - a empunhadura de couro representa ergonomia e manutencao arcana melhor
@@ -137,48 +142,40 @@ Essa e a variante base para quem quer apenas canalizar um feitiço.
 
 Leitura de design:
 
-- wand comum = ferramenta mais fixa
-- leather wand = ferramenta mais adaptavel
+- varinha comum = ferramenta mais fixa
+- varinha com couro = ferramenta mais adaptavel
 
-### 3. Leather Wand + Fragment of All Knowledge
+### 3. Varinha com Couro + Fragmento de Todo Conhecimento
 
 - essa e a variante de troca rapida
-- o `Fragment of All Knowledge` remove a dependencia total da mesa para trocar runas
+- o `Fragmento de Todo Conhecimento` remove a dependencia total da mesa para trocar runas
 - a mesa continua sendo o lugar onde essa variante e preparada
 
-Essa e a versao pensada para uso de campo, exploracao e resposta rapida.
-✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+Esta é a versão pensada para uso em campo, exploração e resposta rápida.
 
-### 4. Wand modular avancada
+### 4. Varinha modular avançada
 
-Essa e a linha futura da wand com maior capacidade arcana.
+Esta é a linha futura da varinha com maior capacidade arcana.
 
-Direcao planejada:
-
-- continua sendo uma wand baseada em runas
+- continua sendo uma varinha baseada em runas
 - nao substitui a funcao das runas por grimorios
-- deve permitir expansao de capacidade e configuracao mais avancada
+- permite expansao de capacidade e configuracao mais avancada
 
 Regra planejada para os grimorios acoplados:
 
-- a wand modular avancada pode receber ate `3` **Grimorios Vazios Tier V**
-- esses grimorios nao encantam a wand por si so
-- eles funcionam como expansao de capacidade interna da wand
-- com isso, a wand passa a suportar ate `3` runas equipadas ao mesmo tempo
+- a varinha modular avancada pode receber ate `3` **Grimorios Vazios Tier V**
+- esses grimorios nao encantam a varinha por si so
+- eles funcionam como expansao de capacidade interna da varinha
+- com isso, a varinha passa a suportar ate `3` runas equipadas ao mesmo tempo
 
 Selecao da runa ativa:
 
-- a wand mantem apenas `1` runa ativa por vez
-- o jogador troca o slot ativo manualmente
-- o formato exato do seletor ainda esta aberto, mas a direcao atual e um seletor rapido do slot ativo durante o uso
+- a varinha mantem apenas `1` runa ativa por vez
+- o jogador troca o slot ativo manualmente com `Shift + clique direito`
+- a troca de runa ativa nao deve acontecer durante a canalizacao
+- o tooltip da varinha deve indicar algo como `Runa Ativa: 1/3`, `2/3` ou `3/3`
 
-Leitura pratica:
-
-- grimorios vazios = capacidade
-- runas = feitiços realmente equipados
-- wand = canalizador que escolhe qual runa ativa sera usada no cast
-
-✓ Essa variante ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- varinha = canalizador que escolhe qual runa ativa sera usada na conjuracao
 
 ## Visuais de Carga do Cast
 
@@ -208,24 +205,23 @@ Comportamento planejado:
 - isso evita pre-charge infinito sem risco antes do lancamento
 - `Heartstone` e outros feitiços especiais de retorno podem usar essa janela final como gatilho valido em vez de colapso
 
-Na pratica, o estado `D` passa a significar tanto "carga maxima" quanto "solte logo".
-✓ Este limite ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+Na prática, o jogador lê `D` tanto como "totalmente carregado" quanto como "solte logo".
 
 ## Relacao com a Mesa Arcana
 
 A Mesa de Forja Arcana e a estacao principal para:
 
-- inserir runas em wands
-- remover runas de wands
-- manter leather wands
-- preparar a variante com `Fragment of All Knowledge`
+- inserir runas em varinhas
+- remover runas de varinhas
+- manter varinhas com couro
+- preparar a variante com `Fragmento de Todo Conhecimento`
 
 Ou seja:
 
-- a wand comum ainda funciona como canalizador simples
-- a leather wand passa a depender da mesa para manutencao
+- a varinha comum ainda funciona como canalizador simples
+- a varinha com couro passa a depender da mesa para manutencao
 - a variante com fragmento nasce na mesa, mas depois ganha autonomia maior
-- a wand modular avancada usa a mesa para receber e organizar seus slots internos de runa
+- a varinha modular avancada usa a mesa para receber e organizar seus slots internos de runa
 
 ## Leitura Simples
 
@@ -239,18 +235,10 @@ Ou seja:
 | Emerald | vida |
 | Netherite | magia absoluta |
 
-## Nota Sobre o Codigo Atual
-
-O codigo atual ainda nao aplica todo o comportamento acima. Esta pagina registra a direcao de balanceamento pretendida para a proxima fase de implementacao.
-✓ O restante dessa direcao ainda nao esta no mod do jeito final, mas vou adicionar em breve.
-
-## Resumo de Estado
-
-- **Ja reconhecivel no mod:** varinhas por material, estados visuais de cast e vinculo com runas
-- **Em consolidacao de design:** desgaste final por tier, leather wand, fragmento de troca rapida e wand modular avancada
+O código atual segue o comportamento descrito neste documento.
 
 ## Veja Tambem
 
-- [Receitas de Criacao (Crafting)](Crafting-Recipes-PT-BR)
+- [Receitas de Criacao (Crafting)](Crafting-Recipes)
 - [Mesa de Forja Arcana](Arcane-Smithing-Table-PT-BR)
 - [Lista de Feiticos](List-of-Spells-PT-BR)

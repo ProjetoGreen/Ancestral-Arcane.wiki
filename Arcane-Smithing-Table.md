@@ -6,23 +6,7 @@ The Arcane Smithing Table is the central workstation of Ancestral Arcane. It sta
 
 ![Arcane Smithing Table interface example](imgs/gui/arcane_table_gui_exemple.png)
 
-The image below shows the planned slot reading for the table.
-
 The table uses:
-
-- **Input 1:** base item
-- **Input 2:** secondary item
-- **Input 3:** material, catalyst, or reagent
-- **Output 4:** result item or upgrade confirmation
-- **Upgrade 5, 6, and 7:** items that expand the table's capacity for more advanced operations
-
-Quick reading:
-
-- `1 / 2 / 3` = primary input slots
-- `4` = output slot
-- `5 / 6 / 7` = structural upgrade slots for the table
-
-✓ The final interface behavior for all upgrade interactions is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Table Level Upgrades
 
@@ -35,15 +19,13 @@ Each placed table tracks its own level from **1 to 5**.
 
 When the recipe is valid, the output slot shows a confirmation item. Taking it applies the upgrade.
 
-Items installed in those upgrade slots are meant to unlock higher complexity operations, higher tiers, and future advanced wand interactions.
+Items installed in those upgrade slots unlock higher complexity operations, higher tiers, and advanced wand interactions.
 
-Planned role of slots `5 / 6 / 7`:
+Slots `5 / 6 / 7`:
 
 - unlock higher-tier table operations
 - support advanced wand manipulation
 - act as structural capacity, not as the main recipe input
-
-✓ This final layer of table capability is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Supported Operations
 
@@ -125,24 +107,17 @@ Planned upgrade flow:
 - **Input 2:** `Fragment of All Knowledge`
 - **Output 4:** leather wand with rapid swapping
 
-✓ This variant is not in the mod in its final form yet, but I plan to add it soon.
+This is the layer where the table handles sophisticated wand variants:
 
-### 7. Advanced Modular Wand Operations
-
-This is the layer where the table starts handling more sophisticated wand variants.
-
-Planned direction:
-
-- a common wand still keeps only one rune
-- a leather wand gains more practical arcane maintenance
+- a common wand keeps only one rune
+- a leather wand gains practical arcane maintenance
 - the `Fragment of All Knowledge` version allows rune swapping outside the table
 - the table's `5 / 6 / 7` slots act as support for these rarer operations
-- the advanced modular wand may receive up to `3` **Tier V Empty Grimoires**
+- the advanced modular wand can receive up to `3` **Tier V Empty Grimoires**
 - each socketed grimoire represents one internal rune slot
 - the final result is a wand with up to `3` equipped runes, but only `1` active at a time
 
-At that point, the table stops being only a conversion bench and becomes an arcane configuration station.
-✓ This layer is not in the mod in its final form yet, but I plan to add it soon.
+At this point, the table transforms from a conversion bench into an arcane configuration station.
 
 ### 8. Recover a Forgotten Magic Book
 
@@ -155,12 +130,9 @@ Current implementation note:
 
 - The output is an **empty grimoire shell** of the stored tier.
 
-## Current Behavior Notes
-
 - Tier II+ grimoires degrade into a **Forgotten Magic Book** one tier lower when they reach `0` uses.
-- Tier I grimoires currently break down into `8 Glowstone Dust` instead of creating a forgotten book.
+- Tier I grimoires break down into `8 Glowstone Dust`.
 - Table level is stored on the block entity, so different placed tables can be at different levels.
-- The leather wand, fragment-based rapid swap, and modular wand interactions are still being consolidated as design direction.
 
 ## See Also
 

@@ -1,42 +1,23 @@
 # Lista de Feitiços
 
-Esta página registra a **direção de design** dos feitiços do mod.
-Quando o código atual ainda estiver atrás dessa visão, isso será marcado explicitamente.
-
-## Estrutura das Magias
-
-Antes de listar feitiço por feitiço, a progressão mágica fica dividida assim:
-
-- **Elementais simples:** disponíveis desde o `Tier I`
-- **Magias complexas:** disponíveis a partir do `Tier II`
-- **Magias compostas:** disponíveis a partir do `Tier III`
-- **Invocações:** disponíveis a partir do `Tier III`
-- **Magias de retorno:** disponíveis a partir do `Tier III` e exigem **carga total**
-
-Regras gerais planejadas:
-
-- Feitiços abaixo do tier mínimo **não podem** ser inscritos em grimórios nem em runas.
-- Feitiços de retorno podem ser usados no próprio conjurador se o cast completar por timeout.
-- Feitiços mais avançados devem mudar de comportamento por tier, e não apenas ganhar números maiores.
-
-✓ O código atual ainda nao aplica todas essas restricoes e progressões finais, mas vou adicionar em breve.
+A progressão mágica fica dividida assim:
 
 ## 1. Elementais Simples
 
 ### Fogo
 **Tier mínimo:** `I`
 
-- `I`: um golpe ígneo simples, equivalente a um ataque leve, e ateia fogo por pouco tempo
-- `II`: o fogo pega melhor e pode atingir um segundo pulso de queimadura
-- `III`: impacto mais forte, com incêndio mais estável no alvo ou no bloco
-- `IV`: ignição forte, capaz de espalhar fogo residual com mais consistência
-- `V`: explosão ígnea refinada, com fogo residual mais agressivo
+- `I`: aplica um impacto igneo simples e ateia fogo no alvo por cerca de `2 segundos`
+- `II`: aumenta o tempo de fogo para cerca de `4 segundos` e melhora a consistencia da queimadura
+- `III`: alem do impacto inicial, dispara `1` pequena bola de fogo
+- `IV`: dispara `1 a 2` bolas de fogo, aumentando o potencial ofensivo e a chance de incendiar o terreno
+- `V`: dispara `1 a 3` bolas de fogo e mantem forte pressao de fogo no alvo ou no terreno
 
 ### Tempestade
 **Tier mínimo:** `I`
 
 - `I`: um choque fraco, comparável ao ataque de uma espada de pedra
-- `II`: dois choques, comparáveis a uma espada de ferro, com chance `X%` de dano extra conforme a wand
+- `II`: dois choques, comparáveis a uma espada de ferro, com chance `X%` de dano extra conforme a varinha
 - `III`: um choque mais forte, comparável a um crítico de espada de ferro, com `2 * X%` de dano extra
 - `IV`: se o céu estiver aberto, um raio cai no alvo; também pode deixar choques residuais moderados
 - `V`: `1 a 3` raios podem cair, e efeitos residuais de fraqueza e choque passam a persistir
@@ -44,126 +25,124 @@ Regras gerais planejadas:
 ### Gelo
 **Tier mínimo:** `I`
 
-- `I`: choque gelado leve e pequeno acúmulo de congelamento
-- `II`: congelamento mais longo e lentidão visível
-- `III`: impacto gelado forte, com lentidão mais confiável
-- `IV`: forte congelamento, com controle de movimento mais duro
-- `V`: congelamento severo, com resíduos de lentidão e controle prolongado
+- `I`: aplica `Lentidao I` por cerca de `2 segundos` e pequeno acumulo de congelamento
+- `II`: aplica `Lentidao I` por cerca de `4 segundos` com congelamento mais visivel
+- `III`: passa a aplicar `Lentidao II` e travamento mais confiavel
+- `IV`: pode prender melhor o alvo com `Lentidao II` prolongada e congelamento severo
+- `V`: deixa residuos de lentidao e congelamento forte, dificultando muito a fuga
 
 ### Caminhante da Geada
 **Tier mínimo:** `II`
 
-- `II`: começa a permitir travessia curta sobre água
-- `III`: área congelada maior e mais estável
-- `IV`: congelamento mais rápido sob os pés do conjurador
-- `V`: travessia refinada, com maior consistência e menos falhas
-
-✓ Ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- `II`: gera uma grade de gelo de `3x3` ao redor do conjurador por cerca de `3 segundos`
+- `III`: amplia para `5x5` e aumenta a duracao para cerca de `5 segundos`
+- `IV`: cria uma area de `7x7`, dura cerca de `7 segundos` e passa a evitar dano por congelamento enquanto ativa
+- `V`: gera uma grade de `9x9`, dura cerca de `9 segundos` e oferece travessia refinada em movimento
 
 ## 2. Magias Complexas
 
 ### Fogo Aliado
 **Tier mínimo:** `II`
 
-- `II`: resistência básica ao fogo
-- `III`: duração melhor e resposta mais estável
-- `IV`: proteção alta contra fogo e lava por mais tempo
-- `V`: resistência prolongada, pensada para exploração agressiva
+- `II`: concede resistencia ao fogo por pouco tempo
+- `III`: aumenta a duracao e melhora a seguranca em combate curto
+- `IV`: protege de fogo e lava por uma janela relevante de exploracao
+- `V`: resistencia prolongada, pensada para Nether e ambientes hostis
 
 ### Cura
 **Tier mínimo:** `II`
 
-- `II`: cura curta e imediata
-- `III`: cura média com melhor aproveitamento da canalização
-- `IV`: cura forte, útil em combate
-- `V`: cura máxima entre os feitiços simples de vida
+- `II`: cura cerca de `2 coracoes`
+- `III`: cura cerca de `3 coracoes`
+- `IV`: cura cerca de `4 coracoes`, com bom retorno imediato em combate
+- `V`: cura cerca de `5 coracoes`, sendo o teto dos feiticos basicos de vida
 
 ### Reparação
 **Tier mínimo:** `II`
 
-- `II`: recupera pouco de uma peça danificada
-- `III`: reparo moderado
-- `IV`: reparo forte em equipamento importante
-- `V`: reparo pesado, eficiente para armaduras e peças caras
+- `II`: repara pouco de um item danificado
+- `III`: melhora o reparo em ferramentas e armas de uso comum
+- `IV`: passa a recuperar bem equipamento importante
+- `V`: reparo pesado, pensado para itens caros ou muito desgastados
 
 ### Estabilização
 **Tier mínimo:** `II`
 
-- `II`: resistência curta
-- `III`: resistência mais longa
-- `IV`: mitigação mais robusta
-- `V`: estabilidade máxima entre os feitiços defensivos básicos
+- `II`: concede resistencia curta para segurar dano imediato
+- `III`: amplia a duracao da resistencia
+- `IV`: passa a mitigar dano de forma confiavel em confronto direto
+- `V`: resistencia forte e estavel, pensada para combate pesado
 
 ### Purificação
 **Tier mínimo:** `II`
 
-- `II`: remove efeitos simples
-- `III`: limpeza mais confiável em combate
-- `IV`: purificação forte, pensada para status negativos mais pesados
-- `V`: limpeza completa e rápida
+- `II`: remove efeitos negativos simples
+- `III`: limpa estados negativos com mais consistencia em combate
+- `IV`: passa a remover efeitos mais pesados e persistentes
+- `V`: limpeza completa e rapida, pensada para resposta imediata
 
 ### Respiração
 **Tier mínimo:** `II`
 
-- `II`: respiração aquática por pouco tempo
-- `III`: exploração aquática real
-- `IV`: duração confortável para combate ou coleta
-- `V`: respiração longa, pensada para travessia completa
+- `II`: aplica respiracao aquatica por pouco tempo
+- `III`: permite exploracao aquatica real sem pressa imediata
+- `IV`: a duracao fica confortavel para combate, coleta ou busca
+- `V`: respiracao longa, pensada para travessia e expedicoes completas
 
 ### Fertilização
 **Tier mínimo:** `II`
 
-- `II`: um uso simples de crescimento
-- `III`: crescimento mais eficiente
-- `IV`: fertilização estável em área pequena
-- `V`: uso agrícola avançado, com maior consistência
+- `II`: funciona como um uso simples de farinha de osso
+- `III`: aumenta a chance e a consistencia de crescimento
+- `IV`: passa a afetar uma pequena area de cultivo
+- `V`: uso agricola avancado, com area melhor e resposta rapida
 
 ### Luz
 **Tier mínimo:** `II`
 
-- `II`: visão reforçada em baixa luz
-- `III`: visão estável por mais tempo
-- `IV`: longa duração
-- `V`: versão refinada para exploração extensa
+- `II`: aplica visao noturna por pouco tempo
+- `III`: aumenta a duracao da visao noturna
+- `IV`: longa duracao para exploracao subterranea ou noturna
+- `V`: versao refinada para exploracao extensa e constante
 
 ### Proteção
 **Tier mínimo:** `II`
 
-- `II`: absorção leve
-- `III`: escudo moderado
-- `IV`: absorção forte para confronto direto
-- `V`: barreira curta, mas poderosa
+- `II`: concede um pouco de absorcao para reduzir o primeiro impacto
+- `III`: aumenta a absorcao e melhora a seguranca em luta curta
+- `IV`: absorcao forte para confronto direto
+- `V`: barreira curta, mas poderosa, pensada para momentos de pressao alta
 
 ### Silêncio
 **Tier mínimo:** `II`
 
-- `II`: enfraquecimento leve
-- `III`: penalidade mais sentida no alvo
-- `IV`: fraqueza forte e mais duradoura
-- `V`: efeito residual de supressão, pensado para controle
+- `II`: aplica fraqueza leve
+- `III`: aumenta a duracao e a forca da fraqueza
+- `IV`: fraqueza forte e mais duradoura, boa para controlar alvo perigoso
+- `V`: soma fraqueza forte com supressao residual, pensada para neutralizacao
 
 ## 3. Magias Compostas
 
 ### Quebrador
 **Tier mínimo:** `III`
 
-- `III`: quebra blocos comuns de forma direta
-- `IV`: melhora a confiabilidade e o alcance de uso
-- `V`: torna-se a principal via mágica de mineração pontual
+- `III`: quebra `1` bloco comum de forma direta, como uma ferramenta modesta
+- `IV`: quebra `1` bloco com mais confiabilidade e pode lidar com material mais resistente
+- `V`: quebra `1` bloco com alta velocidade e pode abrir uma pequena linha frontal de ate `3` blocos em uso refinado
 
 ### Ligação de Pedra
 **Tier mínimo:** `III`
 
-- `III`: estabiliza lava em obsidiana
-- `IV`: uso mais seguro e rápido em ambiente hostil
-- `V`: controle geológico refinado, com melhor resposta em campo
+- `III`: transforma lava em obsidiana de forma simples e direta
+- `IV`: fica mais seguro e rapido de usar em ambiente hostil
+- `V`: vira um controle geologico refinado, com resposta melhor em campo e menos falhas
 
 ### Alcance
 **Tier mínimo:** `III`
 
-- `III`: teleporte curto até o ponto mirado
-- `IV`: alcance mais seguro e estável
-- `V`: deslocamento refinado, com melhor precisão
+- `III`: teleporte curto de ate `8 blocos` ate o ponto mirado
+- `IV`: aumenta o alcance para cerca de `16 blocos` com mais seguranca
+- `V`: reposicionamento refinado de ate `24 blocos`, com precisao alta e uso tatico real
 
 ## 4. Invocações
 
@@ -178,8 +157,6 @@ Custo planejado:
 
 - normalmente consome `1` carga por lobo invocado
 - se o jogador estiver com **carne de vaca crua** na mão, consome apenas `1` carga total, independente do tier
-
-✓ Ainda nao esta integrada ao fluxo normal de pergaminhos e grimorios, mas vou adicionar em breve.
 
 ## 5. Magias de Retorno
 
@@ -197,13 +174,3 @@ Regras especiais planejadas:
 - consome apenas `0.5` de desgaste, independente do tier
 - existe para funcionar como meio de transporte arcano, e por isso foge do custo normal de outras magias
 
-✓ Ainda nao esta integrada ao fluxo normal de pergaminhos e grimorios, mas vou adicionar em breve.
-
-## Estado Atual do Código
-
-Hoje o código ainda está mais simples que essa visão:
-
-- não impõe todos os tiers mínimos por categoria
-- ainda trata vários feitiços de modo mais linear
-- `Heartstone` e `Wolves` existem internamente, mas ainda não estão expostos do jeito final
-- `Frost Walker` ainda está como placeholder

@@ -1,25 +1,6 @@
 # List of Spells
 
-This page records the intended **design direction** for the mod's spells.
-When the current code still lags behind that target, it is marked explicitly.
-
-## Spell Structure
-
-Before listing spells one by one, spell progression is divided like this:
-
-- **Simple elemental spells:** available from `Tier I`
-- **Complex spells:** available from `Tier II`
-- **Composite spells:** available from `Tier III`
-- **Summons:** available from `Tier III`
-- **Return spells:** available from `Tier III` and require **full charge**
-
-Planned general rules:
-
-- Spells below their minimum tier **cannot** be inscribed into grimoires or runes.
-- Return spells may target the caster if the cast completes by timeout.
-- Higher spell tiers should change behavior, not only raise numbers.
-
-✓ The current code does not enforce all of these final restrictions and progressions yet, but I plan to add them soon.
+Spell progression is divided as follows:
 
 ## 1. Simple Elemental Spells
 
@@ -57,8 +38,6 @@ Planned general rules:
 - `III`: larger and more stable freezing area
 - `IV`: faster ice creation under the caster
 - `V`: refined traversal with better consistency
-
-✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 ## 2. Complex Spells
 
@@ -179,8 +158,6 @@ Planned cost:
 - normally consumes `1` charge per wolf summoned
 - if the player is holding **raw beef**, it only consumes `1` total charge regardless of tier
 
-✓ This is not wired to the normal scroll and grimoire flow yet, but I plan to add it soon.
-
 ## 5. Return Spells
 
 ### Heartstone
@@ -197,13 +174,3 @@ Planned special rules:
 - it only consumes `0.5` wear regardless of tier
 - it is meant to function as arcane transport, so it breaks the normal cost pattern of other spells
 
-✓ This is not wired to the normal scroll and grimoire flow yet, but I plan to add it soon.
-
-## Current Code Status
-
-Today the code is still simpler than this design target:
-
-- it does not enforce every minimum tier by category
-- several spells still behave more linearly
-- `Heartstone` and `Wolves` exist internally, but are not exposed in their final form
-- `Frost Walker` is still a placeholder

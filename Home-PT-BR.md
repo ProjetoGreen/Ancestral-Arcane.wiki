@@ -78,9 +78,7 @@ Isso significa que a magia começa cedo, mas o controle mais refinado e as ferra
 - **Runas Tier I** foram pensadas para existir já no **pré-Nether**
 - **Catalisadores Tier V** ficam travados por materiais do **End**
 - O **Grimório Tier V** segue a ideia de **conhecimento perdido**, com receita ritual secreta
-- Parte da progressão descrita na wiki já existe no código, e parte representa a direção de design pretendida para as próximas iterações
-
-✓ Algumas partes desta progressao ainda nao estao no mod do jeito final, mas vou adicionar em breve.
+Isso significa que a magia começa cedo, mas o controle mais refinado e as ferramentas mais fortes ficam guardados para fases mais avançadas da jornada.
 
 ## Escopo Desta Wiki
 

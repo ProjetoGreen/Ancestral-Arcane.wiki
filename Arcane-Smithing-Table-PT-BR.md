@@ -8,7 +8,7 @@ A **Mesa de Forja Arcana** é a estação central do Ancestral Arcane. Ela come�
 
 A imagem abaixo mostra a leitura planejada dos slots da mesa.
 
-A mesa usa:
+A mesa utiliza:
 
 - **Entrada 1:** item base
 - **Entrada 2:** item secundário
@@ -21,8 +21,6 @@ Leitura rápida:
 - `1 / 2 / 3` = slots principais de entrada
 - `4` = slot de saída
 - `5 / 6 / 7` = slots de upgrade estrutural da mesa
-
-✓ A interface final com todos os comportamentos de upgrade ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ## Upgrades da Mesa
 
@@ -37,13 +35,13 @@ Quando a combinação é válida, o slot de saída mostra um item de confirmaç�
 
 Os upgrades instalados nesses slots servem para liberar operações mais complexas, tiers mais altos e futuras interações com varinhas avançadas.
 
-Função planejada dos slots `5 / 6 / 7`:
+Itens instalados nos slots de upgrade desbloqueiam operações de maior complexidade, tiers mais altos e interações avançadas com varinhas.
 
-- destravar operações de tier mais alto da própria mesa
-- sustentar manipulação de varinhas avançadas
-- servir como camada de capacidade estrutural, e não como receita principal
+Slots `5 / 6 / 7`:
 
-✓ Essa camada final de capacidade da mesa ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- desbloqueiam operações de mesa de tier superior
+- suportam manipulação avançada de varinhas
+- atuam como capacidade estrutural, não como entrada principal da receita
 
 ## Operações Suportadas
 
@@ -52,7 +50,7 @@ Função planejada dos slots `5 / 6 / 7`:
 Coloque um **Grimório Vazio** e um **Pergaminho** nos dois primeiros slots.
 
 - O grimório resultante mantém o tier do grimório vazio usado.
-- Um grimório de feitiço novo começa com `tier * 2` usos.
+- Um grimório de feitiço novo começa com os usos definidos pelo tier dele.
 
 ### 2. Grimório de Feitiço -> Runa Inscrita
 
@@ -97,52 +95,47 @@ Coloque apenas uma **Varinha** na Entrada 1.
 - A saída é a varinha sem runa vinculada.
 - A runa armazenada volta para o inventário do jogador ou cai no chão se não houver espaço.
 
-### 6. Operações com Leather Wand
+### 6. Operações com Varinha de Couro
 
 As varinhas com empunhadura de couro passam a ser tratadas como varinhas modulares.
 
-#### Leather Wand normal
+#### Varinha de couro normal
 
 - a troca de runa continua centralizada na mesa
 - a mesa é o lugar seguro para remover a runa atual e inserir outra
-- isso diferencia a leather wand da varinha comum, que continua mais rígida
+- isso diferencia a varinha de couro da varinha comum, que continua mais rígida
 
 Fluxo básico:
 
-- **Entrada 1:** leather wand
+- **Entrada 1:** varinha de couro
 - **Entrada 2:** runa inscrita nova, se houver troca
-- **Saída 4:** wand atualizada
+- **Saída 4:** varinha atualizada
 
-#### Leather Wand com Fragment of All Knowledge
+#### Varinha de couro com Fragmento de Todo Conhecimento
 
-- o `Fragment of All Knowledge` transforma a wand em uma variante de troca rápida
+- o `Fragmento de Todo Conhecimento` transforma a varinha em uma variante de troca rápida
 - depois desse upgrade, a troca de runa deixa de depender exclusivamente da mesa
-- a mesa ainda continua sendo a estação de preparo e upgrade dessa wand
+- a mesa ainda continua sendo a estação de preparo e upgrade dessa varinha
 
 Fluxo de upgrade planejado:
 
-- **Entrada 1:** leather wand
-- **Entrada 2:** `Fragment of All Knowledge`
-- **Saída 4:** leather wand com troca rápida
-
-✓ Essa variante ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- **Entrada 1:** varinha de couro
+- **Entrada 2:** `Fragmento de Todo Conhecimento`
+- **Saída 4:** varinha de couro com troca rápida
 
 ### 7. Operações avançadas com varinhas modulares
 
-Essa é a camada onde a mesa deve passar a lidar com variantes mais sofisticadas de wand.
+Esta é a camada onde a mesa gerencia variantes sofisticadas de varinhas:
 
-Direção planejada:
+- uma varinha comum mantém apenas uma runa
+- uma varinha de couro ganha manutenção arcana prática
+- a versão com o `Fragmento de Todo Conhecimento` permite a troca de runas fora da mesa
+- os slots `5 / 6 / 7` da mesa servem de suporte para essas operações mais raras
+- a varinha modular avançada pode receber até `3` **Grimórios Vazios Tier V**
+- cada grimório encaixado representa um slot interno de runa
+- o resultado final é uma varinha com até `3` runas equipadas, mas apenas `1` ativa por vez
 
-- a wand comum continua com uma runa só
-- a leather wand passa a permitir manutenção arcana mais prática
-- a versão com `Fragment of All Knowledge` passa a permitir troca de runa fora da mesa
-- os slots `5 / 6 / 7` da mesa funcionam como suporte para essas operações mais raras
-- a wand modular avancada pode receber ate `3` **Grimorios Vazios Tier V**
-- cada grimorio acoplado representa um slot interno de runa
-- o resultado final e uma wand com ate `3` runas equipadas, mas apenas `1` ativa por vez
-
-Nesta fase, a mesa deixa de ser só uma bancada de conversão e passa a ser uma estação de configuração arcana.
-✓ Essa camada ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+Neste ponto, a mesa deixa de ser apenas uma bancada de conversão e se torna uma estação de configuração arcana.
 
 ### 8. Recuperar um Livro de Magia Esquecido
 
@@ -157,10 +150,9 @@ Nota sobre o comportamento atual:
 
 ## Notas Sobre o Comportamento Atual
 
-- Grimórios de Tier II+ viram um **Livro de Magia Esquecido** um tier abaixo quando chegam a `0` usos.
-- Grimórios de Tier I atualmente se desfazem em `8 Poeiras de Glowstone` em vez de gerar um livro esquecido.
-- O nível da mesa fica salvo na entidade do bloco, então mesas diferentes podem estar em níveis diferentes.
-- A parte de leather wand, troca rápida com fragmento e operações modulares ainda está sendo consolidada como direção de design.
+- Grimórios de Tier II+ degradam para um **Livro de Magia Esquecido** um tier abaixo quando chegam a `0` usos.
+- Grimórios de Tier I quebram em `8 Glowstone Dust`.
+- O nível da mesa é salvo na entidade de bloco, então mesas diferentes podem estar em níveis diferentes.
 
 ## Veja Também
 

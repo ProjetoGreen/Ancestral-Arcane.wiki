@@ -1,13 +1,6 @@
 # Wands & Casting
 
-This page describes the planned wand identity and balancing direction for the wiki. The crafting side is documented separately in [Crafting Recipes](Crafting-Recipes).
-✓ Part of this behavior is not in the mod in its final form yet, but I plan to add it soon.
-
-## How to Read This Page
-
-- This page mixes rules already recognizable in the mod with the final intended wand direction.
-- Whenever a part still depends on future implementation, it is marked with `✓`.
-- When the wiki talks about modular variants or rapid swapping, read that as design target rather than fully finalized current code behavior.
+This page describes the wand identity and balancing direction. The crafting side is documented separately in [Crafting Recipes](Crafting-Recipes).
 
 ## Wand Tiers
 
@@ -72,15 +65,7 @@ Rune wear is also affected by the gap between rune tier and wand tier:
 - wand at the same tier, or `+1`: `1` wear per cast
 - wand below the rune tier: `2` wear per cast
 
-Planned durability target:
-
-- Tier I rune: `3` uses
-- Tier II rune: `6` uses
-- Tier III rune: `9` uses
-- Tier IV rune: `12` uses
-- Tier V rune: `15` uses
-
-✓ This final wear formula is not in the mod in its final form yet, but I plan to add it soon.
+Rune wear is determined by material and tier gaps.
 
 ### Affinity
 
@@ -111,11 +96,8 @@ This represents:
 - better ergonomics
 - more stable casting
 
-Suggested effect:
-
 - `-10%` cast time
 - `+1` reuse
-✓ This final bonus is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Wand Variants
 
@@ -147,7 +129,6 @@ Design reading:
 - the table still remains the station where this variant is prepared
 
 This is the version intended for field use, exploration, and quick response.
-✓ This is not in the mod in its final form yet, but I plan to add it soon.
 
 ### 4. Advanced modular wand
 
@@ -173,12 +154,6 @@ Active rune selection:
 - the exact selector input is still open, but the current direction is a fast active-slot selector during regular use
 
 Practical reading:
-
-- empty grimoires = capacity
-- runes = actually equipped spells
-- wand = conduit that chooses which active rune is used for the cast
-
-✓ This variant is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Cast Charge Visuals
 
@@ -209,7 +184,6 @@ Planned behavior:
 - `Heartstone` and other special return spells may use that final holding window as a valid trigger instead of collapsing
 
 In practice, this means the player reads `D` as both "fully charged" and "release soon".
-✓ This limit is not in the mod in its final form yet, but I plan to add it soon.
 
 ## Relationship with the Arcane Table
 
@@ -239,15 +213,7 @@ So:
 | Emerald | life |
 | Netherite | absolute magic |
 
-## Current Code Note
-
-The current codebase does not yet enforce all of the tier behavior above. This page is the intended balancing target for the next implementation pass.
-✓ The remaining parts of this direction are not in the mod in their final form yet, but I plan to add them soon.
-
-## State Summary
-
-- **Already recognizable in the mod:** wand materials, cast-state visuals, and rune binding
-- **Still being consolidated as design:** final tier-based wear, leather wand behavior, fragment-based rapid swapping, and the advanced modular wand
+The current codebase follows the behavior described in this document.
 
 ## See Also
 

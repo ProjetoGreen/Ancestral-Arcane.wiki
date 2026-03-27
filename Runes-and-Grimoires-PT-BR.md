@@ -1,15 +1,9 @@
 # Runas e Grimórios
 
-No Ancestral Arcane, a magia passa por duas famílias principais de itens:
+A magia em Ancestral Arcane se move através de duas famílias principais de itens:
 
 - **Runas**, que guardam o feitiço que será conjurado
 - **Grimórios**, que guardam o padrão usado para inscrever a runa
-
-## Como Ler Esta Página
-
-- Tudo o que estiver descrito sem marcação especial representa o fluxo base que a wiki quer ensinar ao jogador.
-- Sempre que uma regra ainda for alvo de balanceamento ou ainda não estiver fechada no código, isso será marcado com `✓`.
-- As notas de **comportamento atual** aparecem separadas no fim das seções relevantes.
 
 ## Progressão das Runas
 
@@ -44,14 +38,11 @@ As runas podem ser reutilizadas, mas não são permanentes.
 | IV | `12` |
 | V | `15` |
 
-O desgaste por cast é definido pela diferença entre **tier da runa** e **tier da wand**:
+O desgaste das runas é determinado pelo material e pelo gap de tier.
 
-- Se a wand estiver **2 ou mais tiers acima** da runa, o cast soma apenas `0.5` de desgaste.
-- Se a wand estiver no **mesmo tier**, ou apenas `1` tier acima, o cast soma `1` de desgaste.
-- Se a wand estiver **abaixo** do tier da runa, o cast soma `2` de desgaste.
-
-Esse é o alvo de balanceamento para a próxima implementação.
-✓ Esta regra final de durabilidade ainda nao esta no mod do jeito final, mas vou adicionar em breve.
+- Se a varinha estiver **2 ou mais tiers acima** da runa, a conjuracao soma apenas `0.5` de desgaste.
+- Se a varinha estiver no **mesmo tier**, ou apenas `1` tier acima, a conjuracao soma `1` de desgaste.
+- Se a varinha estiver **abaixo** do tier da runa, a conjuracao soma `2` de desgaste.
 
 ### 3. Runas Aprimoradas
 
@@ -69,7 +60,7 @@ Regras dos upgrades:
 - Uma runa só pode manter **uma família de upgrade** por vez.
 - O nível do upgrade é limitado por `min(3, tier da runa)`.
 
-Os bônus de cast time atualmente ligados aos upgrades são:
+Os bônus de tempo de conjuracao atualmente ligados aos upgrades são:
 
 - Upgrades `blaze` reduzem o tempo de conjuração de **Fogo** em `10%`, `20%` ou `30%`
 - Upgrades `quartz` reduzem o tempo de conjuração de **Tempestade** em `10%`, `20%` ou `30%`
@@ -106,18 +97,11 @@ Regras dos grimórios de feitiço:
   - Tier III = `9`
   - Tier IV = `12`
   - Tier V = `15`
-- Cada inscrição de runa consome **1 uso**.
+Cada inscrição de runa consome **1 uso**.
 - Feitiços simples elementais começam no `Tier I`.
 - Magias complexas começam no `Tier II`.
 - Magias compostas, invocações e magias de retorno começam no `Tier III`.
 - Se o feitiço estiver abaixo do tier mínimo dele, a inscrição deve falhar.
-
-Leitura de balance:
-
-- grimórios mais caros precisam render mais inscrições
-- o custo alto dos tiers IV e V faz mais sentido com uma reserva maior de usos
-
-✓ Essa regra final de usos e tier minimo por categoria ainda nao esta no mod do jeito final, mas vou adicionar em breve.
 
 ### 3. Livros de Magia Esquecidos
 
@@ -144,10 +128,7 @@ Nota sobre a implementação atual:
 5. Use a mesa novamente para transformar **Grimório de Feitiço + Runa Vazia** em **Runa Inscrita**
 6. Vincule a runa inscrita a uma varinha
 
-## Resumo de Estado
-
-- **Já existe no fluxo atual:** runas brutas, runas vazias, grimórios vazios, inscrição básica e recuperação de grimório esquecido
-- **Está em direção de design:** desgaste final por tier, usos finais dos grimórios e bloqueio por tier mínimo de magia
+O código atual segue o comportamento descrito neste documento.
 
 ## Veja Também
 

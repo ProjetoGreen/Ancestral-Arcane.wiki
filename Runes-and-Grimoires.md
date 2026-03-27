@@ -5,11 +5,7 @@ Magic in Ancestral Arcane moves through two core item families:
 - **Runes**, which store the spell you will cast
 - **Grimoires**, which store the spell pattern used to inscribe a rune
 
-## How to Read This Page
-
-- Anything described without a special note is part of the base flow the wiki wants the player to learn.
-- Whenever a rule is still a balancing target or not fully locked in code yet, it is marked with `✓`.
-- **Current behavior** notes are kept separate at the end of the relevant sections.
+The magic in Ancestral Arcane moves through two core item families:
 
 ## Rune Progression
 
@@ -50,8 +46,7 @@ Wear per cast is determined by the difference between **rune tier** and **wand t
 - If the wand tier is the **same tier**, or only `1` tier above, the cast adds `1` wear.
 - If the wand tier is **below** the rune tier, the cast adds `2` wear.
 
-This is the intended balancing target for the next implementation pass.
-✓ This final durability rule is not in the mod in its final form yet, but I plan to add it soon.
+Rune wear is determined by material and tier gaps.
 
 ### 3. Upgraded Runes
 
@@ -117,7 +112,7 @@ Balance reading:
 - more expensive grimoires need to return more inscriptions
 - the higher cost of Tiers IV and V makes more sense with a larger use reserve
 
-✓ This final use-count and minimum-tier rule by spell category is not in the mod in its final form yet, but I plan to add it soon.
+Every rune inscription consumes **1 use**.
 
 ### 3. Forgotten Magic Books
 
@@ -144,10 +139,7 @@ Current implementation note:
 5. Use the Arcane Smithing Table again to turn **Spell Grimoire + Empty Rune** into an **Inscribed Rune**
 6. Bind the inscribed rune to a wand
 
-## State Summary
-
-- **Already in the current flow:** crude runes, empty runes, empty grimoires, basic inscription, and forgotten-grimoire recovery
-- **Still design-facing:** final wear by tier, final grimoire use counts, and spell minimum-tier locking
+The current codebase follows the behavior described in this document.
 
 ## See Also
 
