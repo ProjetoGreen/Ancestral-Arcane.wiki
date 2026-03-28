@@ -4,7 +4,7 @@ A progressão mágica fica dividida assim:
 
 ## 1. Elementais Simples
 
-### Fogo
+### Fogo <img src="imgs/scrolls/scroll_fire.png" width="24">
 **Tier mínimo:** `I`
 
 - `I`: aplica um impacto igneo simples e ateia fogo no alvo por cerca de `2 segundos`
@@ -13,7 +13,7 @@ A progressão mágica fica dividida assim:
 - `IV`: dispara `1 a 2` bolas de fogo, aumentando o potencial ofensivo e a chance de incendiar o terreno
 - `V`: dispara `1 a 3` bolas de fogo e mantem forte pressao de fogo no alvo ou no terreno
 
-### Tempestade
+### Tempestade <img src="imgs/scrolls/scroll_storm.png" width="24">
 **Tier mínimo:** `I`
 
 - `I`: um choque fraco, comparável ao ataque de uma espada de pedra
@@ -22,7 +22,7 @@ A progressão mágica fica dividida assim:
 - `IV`: se o céu estiver aberto, um raio cai no alvo; também pode deixar choques residuais moderados
 - `V`: `1 a 3` raios podem cair, e efeitos residuais de fraqueza e choque passam a persistir
 
-### Gelo
+### Gelo <img src="imgs/scrolls/scroll_frost.png" width="24">
 **Tier mínimo:** `I`
 
 - `I`: aplica `Lentidao I` por cerca de `2 segundos` e pequeno acumulo de congelamento
@@ -31,7 +31,7 @@ A progressão mágica fica dividida assim:
 - `IV`: pode prender melhor o alvo com `Lentidao II` prolongada e congelamento severo
 - `V`: deixa residuos de lentidao e congelamento forte, dificultando muito a fuga
 
-### Caminhante da Geada
+### Caminhante da Geada <img src="imgs/scrolls/scroll_frost_walker.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: gera uma grade de gelo de `3x3` ao redor do conjurador por cerca de `3 segundos`
@@ -41,7 +41,7 @@ A progressão mágica fica dividida assim:
 
 ## 2. Magias Complexas
 
-### Fogo Aliado
+### Fogo Aliado <img src="imgs/scrolls/scroll_fire_friend.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: concede resistencia ao fogo por pouco tempo
@@ -49,7 +49,7 @@ A progressão mágica fica dividida assim:
 - `IV`: protege de fogo e lava por uma janela relevante de exploracao
 - `V`: resistencia prolongada, pensada para Nether e ambientes hostis
 
-### Cura
+### Cura <img src="imgs/scrolls/scroll_heal.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: cura cerca de `2 coracoes`
@@ -57,7 +57,7 @@ A progressão mágica fica dividida assim:
 - `IV`: cura cerca de `4 coracoes`, com bom retorno imediato em combate
 - `V`: cura cerca de `5 coracoes`, sendo o teto dos feiticos basicos de vida
 
-### Reparação
+### Reparação <img src="imgs/scrolls/scroll_mend.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: repara pouco de um item danificado
@@ -65,7 +65,7 @@ A progressão mágica fica dividida assim:
 - `IV`: passa a recuperar bem equipamento importante
 - `V`: reparo pesado, pensado para itens caros ou muito desgastados
 
-### Estabilização
+### Estabilização <img src="imgs/scrolls/scroll_stabilize.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: concede resistencia curta para segurar dano imediato
@@ -73,7 +73,7 @@ A progressão mágica fica dividida assim:
 - `IV`: passa a mitigar dano de forma confiavel em confronto direto
 - `V`: resistencia forte e estavel, pensada para combate pesado
 
-### Purificação
+### Purificação <img src="imgs/scrolls/scroll_cleanse.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: remove efeitos negativos simples
@@ -81,7 +81,7 @@ A progressão mágica fica dividida assim:
 - `IV`: passa a remover efeitos mais pesados e persistentes
 - `V`: limpeza completa e rapida, pensada para resposta imediata
 
-### Respiração
+### Respiração <img src="imgs/scrolls/scroll_breathe.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: aplica respiracao aquatica por pouco tempo
@@ -89,7 +89,7 @@ A progressão mágica fica dividida assim:
 - `IV`: a duracao fica confortavel para combate, coleta ou busca
 - `V`: respiracao longa, pensada para travessia e expedicoes completas
 
-### Fertilização
+### Fertilização <img src="imgs/scrolls/scroll_fertilize.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: funciona como um uso simples de farinha de osso
@@ -97,7 +97,7 @@ A progressão mágica fica dividida assim:
 - `IV`: passa a afetar uma pequena area de cultivo
 - `V`: uso agricola avancado, com area melhor e resposta rapida
 
-### Luz
+### Luz <img src="imgs/scrolls/scroll_light.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: aplica visao noturna por pouco tempo
@@ -105,7 +105,7 @@ A progressão mágica fica dividida assim:
 - `IV`: longa duracao para exploracao subterranea ou noturna
 - `V`: versao refinada para exploracao extensa e constante
 
-### Proteção
+### Proteção <img src="imgs/scrolls/scroll_ward.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: concede um pouco de absorcao para reduzir o primeiro impacto
@@ -113,7 +113,7 @@ A progressão mágica fica dividida assim:
 - `IV`: absorcao forte para confronto direto
 - `V`: barreira curta, mas poderosa, pensada para momentos de pressao alta
 
-### Silêncio
+### Silêncio <img src="imgs/scrolls/scroll_silence.png" width="24">
 **Tier mínimo:** `II`
 
 - `II`: aplica fraqueza leve
@@ -123,21 +123,21 @@ A progressão mágica fica dividida assim:
 
 ## 3. Magias Compostas
 
-### Quebrador
+### Quebrador <img src="imgs/scrolls/scroll_breaker.png" width="24">
 **Tier mínimo:** `III`
 
 - `III`: quebra `1` bloco comum de forma direta, como uma ferramenta modesta
 - `IV`: quebra `1` bloco com mais confiabilidade e pode lidar com material mais resistente
 - `V`: quebra `1` bloco com alta velocidade e pode abrir uma pequena linha frontal de ate `3` blocos em uso refinado
 
-### Ligação de Pedra
+### Ligação de Pedra <img src="imgs/scrolls/scroll_stonebind.png" width="24">
 **Tier mínimo:** `III`
 
 - `III`: transforma lava em obsidiana de forma simples e direta
 - `IV`: fica mais seguro e rapido de usar em ambiente hostil
 - `V`: vira um controle geologico refinado, com resposta melhor em campo e menos falhas
 
-### Alcance
+### Alcance <img src="imgs/scrolls/scroll_reach.png" width="24">
 **Tier mínimo:** `III`
 
 - `III`: teleporte curto de ate `8 blocos` ate o ponto mirado

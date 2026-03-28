@@ -35,7 +35,6 @@ Quando a combinação é válida, o slot de saída mostra um item de confirmaç�
 
 Os upgrades instalados nesses slots servem para liberar operações mais complexas, tiers mais altos e futuras interações com varinhas avançadas.
 
-Itens instalados nos slots de upgrade desbloqueiam operações de maior complexidade, tiers mais altos e interações avançadas com varinhas.
 
 Slots `5 / 6 / 7`:
 

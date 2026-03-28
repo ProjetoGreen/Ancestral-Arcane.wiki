@@ -237,8 +237,8 @@ Ou seja:
 
 O código atual segue o comportamento descrito neste documento.
 
-## Veja Tambem
+## Veja Também
 
-- [Receitas de Criacao (Crafting)](Crafting-Recipes)
+- [Receitas de Criação (Crafting)](Crafting-Recipes-PT-BR)
 - [Mesa de Forja Arcana](Arcane-Smithing-Table-PT-BR)
-- [Lista de Feiticos](List-of-Spells-PT-BR)
+- [Lista de Feitiços](List-of-Spells-PT-BR)

@@ -34,7 +34,13 @@ Slots `5 / 6 / 7`:
 Place an **Empty Grimoire** and a **Scroll** in the first two input slots.
 
 - The resulting spell grimoire keeps the empty grimoire's tier.
-- A newly created spell grimoire starts with `tier * 2` uses.
+- A newly created spell grimoire starts with uses based on its tier:
+  - Tier I: `3`
+  - Tier II: `6`
+  - Tier III: `9`
+  - Tier IV: `12`
+  - Tier V: `15`
+- Each rune inscription consumes **1 use**.
 
 ### 2. Spell Grimoire -> Inscribed Rune
 

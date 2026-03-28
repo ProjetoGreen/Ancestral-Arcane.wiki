@@ -27,7 +27,6 @@ The core block to inscribe magic and upgrade runes.
 
 ### Home Anchor
 A mystical block that serves as a permanent return point. When placed, it can be synchronized with a **Heartstone** spell to allow long-distance teleportation back to its location.
-A mystical anchor for specific teleportation or home bindings.
 
 | | | | ➡️ | Result |
 |:---:|:---:|:---:|:---:|:---:|

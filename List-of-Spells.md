@@ -4,7 +4,7 @@ Spell progression is divided as follows:
 
 ## 1. Simple Elemental Spells
 
-### Fire
+### Fire <img src="imgs/scrolls/scroll_fire.png" width="24">
 **Minimum tier:** `I`
 
 - `I`: a simple fire strike with light burning
@@ -13,7 +13,7 @@ Spell progression is divided as follows:
 - `IV`: strong ignition with more consistent residual fire
 - `V`: refined fire burst with aggressive lingering burn
 
-### Storm
+### Storm <img src="imgs/scrolls/scroll_storm.png" width="24">
 **Minimum tier:** `I`
 
 - `I`: one weak shock, comparable to a stone sword hit
@@ -22,7 +22,7 @@ Spell progression is divided as follows:
 - `IV`: if the sky is open, real lightning strikes the target; moderate residual shocks may remain
 - `V`: `1 to 3` lightning strikes may land, and lingering weakness plus shock effects persist
 
-### Frost
+### Frost <img src="imgs/scrolls/scroll_frost.png" width="24">
 **Minimum tier:** `I`
 
 - `I`: light frost impact with mild freezing
@@ -31,7 +31,7 @@ Spell progression is divided as follows:
 - `IV`: heavy freezing and harsher movement control
 - `V`: severe freezing with lingering slow and control effects
 
-### Frost Walker
+### Frost Walker <img src="imgs/scrolls/scroll_frost_walker.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: starts allowing short traversal over water
@@ -41,7 +41,7 @@ Spell progression is divided as follows:
 
 ## 2. Complex Spells
 
-### Fire Friend
+### Fire Friend <img src="imgs/scrolls/scroll_fire_friend.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: basic fire resistance
@@ -49,7 +49,7 @@ Spell progression is divided as follows:
 - `IV`: strong fire and lava protection for longer
 - `V`: long-lasting fire protection tuned for aggressive exploration
 
-### Heal
+### Heal <img src="imgs/scrolls/scroll_heal.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: short immediate healing
@@ -57,7 +57,7 @@ Spell progression is divided as follows:
 - `IV`: strong combat healing
 - `V`: maximum healing among the basic life spells
 
-### Mend
+### Mend <img src="imgs/scrolls/scroll_mend.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: repairs a small amount on one damaged item
@@ -65,7 +65,7 @@ Spell progression is divided as follows:
 - `IV`: strong repair for important gear
 - `V`: heavy repair efficiency for expensive equipment
 
-### Stabilize
+### Stabilize <img src="imgs/scrolls/scroll_stabilize.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: short resistance
@@ -73,7 +73,7 @@ Spell progression is divided as follows:
 - `IV`: stronger mitigation
 - `V`: maximum stability among the basic defensive spells
 
-### Cleanse
+### Cleanse <img src="imgs/scrolls/scroll_cleanse.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: removes simple negative effects
@@ -81,7 +81,7 @@ Spell progression is divided as follows:
 - `IV`: strong purification for heavier status pressure
 - `V`: fast full cleanse
 
-### Breathe
+### Breathe <img src="imgs/scrolls/scroll_breathe.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: short water breathing
@@ -89,7 +89,7 @@ Spell progression is divided as follows:
 - `IV`: comfortable duration for combat or gathering
 - `V`: long-lasting underwater traversal
 
-### Fertilize
+### Fertilize <img src="imgs/scrolls/scroll_fertilize.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: a simple growth pulse
@@ -97,7 +97,7 @@ Spell progression is divided as follows:
 - `IV`: stable small-area fertilization
 - `V`: advanced agricultural use with higher consistency
 
-### Light
+### Light <img src="imgs/scrolls/scroll_light.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: reinforced low-light vision
@@ -105,7 +105,7 @@ Spell progression is divided as follows:
 - `IV`: long-duration vision support
 - `V`: refined exploration-grade version
 
-### Ward
+### Ward <img src="imgs/scrolls/scroll_ward.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: light absorption
@@ -113,7 +113,7 @@ Spell progression is divided as follows:
 - `IV`: strong absorption for direct fights
 - `V`: short but powerful barrier
 
-### Silence
+### Silence <img src="imgs/scrolls/scroll_silence.png" width="24">
 **Minimum tier:** `II`
 
 - `II`: light weakening
@@ -123,21 +123,21 @@ Spell progression is divided as follows:
 
 ## 3. Composite Spells
 
-### Breaker
+### Breaker <img src="imgs/scrolls/scroll_breaker.png" width="24">
 **Minimum tier:** `III`
 
 - `III`: breaks common blocks directly
 - `IV`: better reliability and working range
 - `V`: becomes the main magical route for focused mining
 
-### Stonebind
+### Stonebind <img src="imgs/scrolls/scroll_stonebind.png" width="24">
 **Minimum tier:** `III`
 
 - `III`: stabilizes lava into obsidian
 - `IV`: safer and faster use in hostile terrain
 - `V`: refined geological control with better field response
 
-### Reach
+### Reach <img src="imgs/scrolls/scroll_reach.png" width="24">
 **Minimum tier:** `III`
 
 - `III`: short teleport to the looked-at point
